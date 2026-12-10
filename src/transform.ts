@@ -206,10 +206,15 @@ export function buildChangelog(diffInfo: DiffInfo, origPrs: PullRequestInfo[], o
   const externalContributorString = contributorsArray.filter(value => value !== `@${options.owner}`).join(', ')
   core.setOutput('contributors', contributorsArray.join(','))
 
+  // collect contributors whose first PR was merged in this release (requires `fetchNewContributors`)
+  const newContributorsArray = Array.from(new Set(prs.filter(pr => pr.newContributor).map(pr => `@${pr.author}`)))
+  core.setOutput('new_contributors', newContributorsArray.join(','))
+
   const releaseNotesTemplateContext = buildReleaseNotesTemplateContext(
     changelogStrings,
     contributorsString,
     externalContributorString,
+    newContributorsArray.join(', '),
     prStrings,
     diffInfo,
     options
@@ -281,7 +286,7 @@ function buildPrStringsAndFillCategoryEntries(
   const uncategorizedPrs: string[] = []
 
   // bring elements in order
-  prLoop: for (const [pr, body] of prInfoMap) {
+  for (const [pr, body] of prInfoMap) {
     if (
       haveCommonElementsArr(
         ignoredLabels.map(lbl => lbl.toLocaleLowerCase('en')),
@@ -300,10 +305,10 @@ function buildPrStringsAndFillCategoryEntries(
     const filteredCategories = filterCategoriesByPrType(categories, pr)
     for (const category of filteredCategories) {
       const [matched, consumed] = recursiveCategorizePr(category, pr, body)
-      if (consumed) {
-        continue prLoop
-      }
       matchedOnce = matchedOnce || matched
+      if (consumed) {
+        break // consumed PRs won't show up in any category after
+      }
     }
 
     if (!matchedOnce) {
@@ -407,6 +412,7 @@ function buildReleaseNotesTemplateContext(
   changelogStrings: ChangelogStrings,
   contributorsString: string,
   externalContributorString: string,
+  newContributorsString: string,
   prStrings: PrStrings,
   diffInfo: DiffInfo,
   options: ReleaseNotesOptions
@@ -429,6 +435,7 @@ function buildReleaseNotesTemplateContext(
   // fill special collected contributors
   releaseNotesTemplateContext.set('CONTRIBUTORS', contributorsString)
   releaseNotesTemplateContext.set('EXTERNAL_CONTRIBUTORS', externalContributorString)
+  releaseNotesTemplateContext.set('NEW_CONTRIBUTORS', newContributorsString)
   // fill other placeholders
   releaseNotesTemplateContext.set('CATEGORIZED_COUNT', categorizedList.length.toString())
   releaseNotesTemplateContext.set('UNCATEGORIZED_COUNT', uncategorizedList.length.toString())
@@ -466,10 +473,13 @@ function recursiveCategorizePr(category: Category, pr: PullRequestInfo, body: st
 
   // only do children if parent also matches
   if (category.categories && matchesParent) {
-    for (const childCategory of category.categories) {
+    for (const childCategory of filterCategoriesByPrType(category.categories, pr)) {
       const [childMatched, childConsumed] = recursiveCategorizePr(childCategory, pr, body)
       matched = matched || childMatched // at least one time it matched
-      consumed = childConsumed
+      if (childConsumed) {
+        consumed = true // a consuming child keeps the PR out of all following categories
+        break
+      }
     }
   }
 
