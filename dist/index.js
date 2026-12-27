@@ -1,8 +1,24 @@
 import './sourcemap-register.cjs';import { createRequire as __WEBPACK_EXTERNAL_createRequire } from "module";
+const __WEBPACK_EXTERNAL_createRequire_require = __WEBPACK_EXTERNAL_createRequire(import.meta.url);
+import { EOL as __WEBPACK_EXTERNAL_MODULE_os_EOL__, default as __WEBPACK_EXTERNAL_MODULE_os_default__ } from "os";
+import { randomUUID as __WEBPACK_EXTERNAL_MODULE_crypto_randomUUID__ } from "crypto";
+import { appendFileSync as __WEBPACK_EXTERNAL_MODULE_fs_appendFileSync__, constants as __WEBPACK_EXTERNAL_MODULE_fs_constants__, existsSync as __WEBPACK_EXTERNAL_MODULE_fs_existsSync__, mkdirSync as __WEBPACK_EXTERNAL_MODULE_fs_mkdirSync__, promises as __WEBPACK_EXTERNAL_MODULE_fs_promises__, readFileSync as __WEBPACK_EXTERNAL_MODULE_fs_readFileSync__, statSync as __WEBPACK_EXTERNAL_MODULE_fs_statSync__, writeFileSync as __WEBPACK_EXTERNAL_MODULE_fs_writeFileSync__ } from "fs";
+import { basename as __WEBPACK_EXTERNAL_MODULE_path_basename__, delimiter as __WEBPACK_EXTERNAL_MODULE_path_delimiter__, dirname as __WEBPACK_EXTERNAL_MODULE_path_dirname__, extname as __WEBPACK_EXTERNAL_MODULE_path_extname__, join as __WEBPACK_EXTERNAL_MODULE_path_join__, resolve as __WEBPACK_EXTERNAL_MODULE_path_resolve__, sep as __WEBPACK_EXTERNAL_MODULE_path_sep__ } from "path";
+import { Agent as __WEBPACK_EXTERNAL_MODULE_http_Agent__ } from "http";
+import { Agent as __WEBPACK_EXTERNAL_MODULE_https_Agent__ } from "https";
+import "string_decoder";
+import { EventEmitter as __WEBPACK_EXTERNAL_MODULE_events_EventEmitter__ } from "events";
+import { spawn as __WEBPACK_EXTERNAL_MODULE_child_process_spawn__ } from "child_process";
+import { default as __WEBPACK_EXTERNAL_MODULE_assert_default__ } from "assert";
+import { setTimeout as __WEBPACK_EXTERNAL_MODULE_timers_setTimeout__ } from "timers";
+import { env as __WEBPACK_EXTERNAL_MODULE_process_env__ } from "process";
+import { Socket as __WEBPACK_EXTERNAL_MODULE_net_Socket__, connect as __WEBPACK_EXTERNAL_MODULE_net_connect__, isIP as __WEBPACK_EXTERNAL_MODULE_net_isIP__, isIPv6 as __WEBPACK_EXTERNAL_MODULE_net_isIPv6__ } from "net";
+import { connect as __WEBPACK_EXTERNAL_MODULE_tls_connect__ } from "tls";
+import { URL as __WEBPACK_EXTERNAL_MODULE_url_URL__ } from "url";
 /******/ var __webpack_modules__ = ({
 
-/***/ 9659:
-/***/ (function(__unused_webpack_module, exports, __nccwpck_require__) {
+/***/ 9659
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -742,10 +758,10 @@ exports.HttpClient = HttpClient;
 const lowercaseKeys = (obj) => Object.keys(obj).reduce((c, k) => ((c[k.toLowerCase()] = obj[k]), c), {});
 //# sourceMappingURL=index.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 3335:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 3335
+(__unused_webpack_module, exports) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -842,10 +858,10 @@ class DecodedURL extends URL {
 }
 //# sourceMappingURL=proxy.js.map
 
-/***/ }),
+/***/ },
 
-/***/ 6110:
-/***/ ((module, exports, __nccwpck_require__) => {
+/***/ 6110
+(module, exports, __nccwpck_require__) {
 
 /* eslint-env browser */
 
@@ -1121,10 +1137,10 @@ formatters.j = function (v) {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 897:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 897
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 /**
@@ -1420,10 +1436,10 @@ function setup(env) {
 module.exports = setup;
 
 
-/***/ }),
+/***/ },
 
-/***/ 2830:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2830
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 /**
  * Detect Electron renderer / nwjs process, which is node, but we should
@@ -1437,10 +1453,10 @@ if (typeof process === 'undefined' || process.type === 'renderer' || process.bro
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5108:
-/***/ ((module, exports, __nccwpck_require__) => {
+/***/ 5108
+(module, exports, __nccwpck_require__) {
 
 /**
  * Module dependencies.
@@ -1707,10 +1723,10 @@ formatters.O = function (v) {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 3350:
-/***/ (function(module, __unused_webpack_exports, __nccwpck_require__) {
+/***/ 3350
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 /* module decorator */ module = __nccwpck_require__.nmd(module);
 //! moment.js
@@ -4005,7 +4021,7 @@ formatters.O = function (v) {
         ) {
             try {
                 oldLocale = globalLocale._abbr;
-                aliasedRequire = __WEBPACK_EXTERNAL_createRequire(import.meta.url);
+                aliasedRequire = __WEBPACK_EXTERNAL_createRequire_require;
                 aliasedRequire('./locale/' + normalizedName);
                 getSetGlobalLocale(oldLocale);
             } catch (e) {
@@ -7631,10 +7647,10 @@ formatters.O = function (v) {
 })));
 
 
-/***/ }),
+/***/ },
 
-/***/ 744:
-/***/ ((module) => {
+/***/ 744
+(module) {
 
 /**
  * Helpers.
@@ -7800,10 +7816,10 @@ function plural(ms, msAbs, n, name) {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9379:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9379
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -7950,10 +7966,10 @@ const SemVer = __nccwpck_require__(7163)
 const Range = __nccwpck_require__(6782)
 
 
-/***/ }),
+/***/ },
 
-/***/ 6782:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6782
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -8076,7 +8092,7 @@ class Range {
     debug('hyphen replace', range)
 
     // `> 1.2.3 < 1.2.5` => `>1.2.3 <1.2.5`
-    range = range.replace(re[t.COMPARATORTRIM], comparatorTrimReplace)
+    range = trimComparatorWhitespace(range)
     debug('comparator trim', range)
 
     // `~ 1.2.3` => `~1.2.3`
@@ -8181,11 +8197,11 @@ const parseOptions = __nccwpck_require__(356)
 const Comparator = __nccwpck_require__(9379)
 const debug = __nccwpck_require__(1159)
 const SemVer = __nccwpck_require__(7163)
+const trimComparatorWhitespace = __nccwpck_require__(9737)
 const {
   safeRe: re,
   src,
   t,
-  comparatorTrimReplace,
   tildeTrimReplace,
   caretTrimReplace,
 } = __nccwpck_require__(5471)
@@ -8534,10 +8550,10 @@ const testSet = (set, version, options) => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7163:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7163
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -8891,10 +8907,10 @@ class SemVer {
 module.exports = SemVer
 
 
-/***/ }),
+/***/ },
 
-/***/ 1799:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1799
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -8906,10 +8922,10 @@ const clean = (version, options) => {
 module.exports = clean
 
 
-/***/ }),
+/***/ },
 
-/***/ 8646:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8646
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -8967,10 +8983,10 @@ const cmp = (a, op, b, loose) => {
 module.exports = cmp
 
 
-/***/ }),
+/***/ },
 
-/***/ 5385:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5385
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9036,10 +9052,10 @@ const coerce = (version, options) => {
 module.exports = coerce
 
 
-/***/ }),
+/***/ },
 
-/***/ 7648:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7648
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9052,10 +9068,10 @@ const compareBuild = (a, b, loose) => {
 module.exports = compareBuild
 
 
-/***/ }),
+/***/ },
 
-/***/ 6874:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6874
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9064,10 +9080,10 @@ const compareLoose = (a, b) => compare(a, b, true)
 module.exports = compareLoose
 
 
-/***/ }),
+/***/ },
 
-/***/ 8469:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8469
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9078,10 +9094,10 @@ const compare = (a, b, loose) =>
 module.exports = compare
 
 
-/***/ }),
+/***/ },
 
-/***/ 711:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 711
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9145,10 +9161,10 @@ const diff = (version1, version2) => {
 module.exports = diff
 
 
-/***/ }),
+/***/ },
 
-/***/ 2701:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2701
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9157,10 +9173,10 @@ const eq = (a, b, loose) => compare(a, b, loose) === 0
 module.exports = eq
 
 
-/***/ }),
+/***/ },
 
-/***/ 6599:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6599
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9169,10 +9185,10 @@ const gt = (a, b, loose) => compare(a, b, loose) > 0
 module.exports = gt
 
 
-/***/ }),
+/***/ },
 
-/***/ 1236:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1236
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9181,10 +9197,10 @@ const gte = (a, b, loose) => compare(a, b, loose) >= 0
 module.exports = gte
 
 
-/***/ }),
+/***/ },
 
-/***/ 2338:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2338
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9209,10 +9225,10 @@ const inc = (version, release, options, identifier, identifierBase) => {
 module.exports = inc
 
 
-/***/ }),
+/***/ },
 
-/***/ 3872:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3872
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9221,10 +9237,10 @@ const lt = (a, b, loose) => compare(a, b, loose) < 0
 module.exports = lt
 
 
-/***/ }),
+/***/ },
 
-/***/ 6717:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6717
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9233,10 +9249,10 @@ const lte = (a, b, loose) => compare(a, b, loose) <= 0
 module.exports = lte
 
 
-/***/ }),
+/***/ },
 
-/***/ 8511:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8511
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9245,10 +9261,10 @@ const major = (a, loose) => new SemVer(a, loose).major
 module.exports = major
 
 
-/***/ }),
+/***/ },
 
-/***/ 2603:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2603
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9257,10 +9273,10 @@ const minor = (a, loose) => new SemVer(a, loose).minor
 module.exports = minor
 
 
-/***/ }),
+/***/ },
 
-/***/ 4974:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4974
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9269,10 +9285,10 @@ const neq = (a, b, loose) => compare(a, b, loose) !== 0
 module.exports = neq
 
 
-/***/ }),
+/***/ },
 
-/***/ 6353:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6353
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9294,10 +9310,10 @@ const parse = (version, options, throwErrors = false) => {
 module.exports = parse
 
 
-/***/ }),
+/***/ },
 
-/***/ 8756:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8756
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9306,10 +9322,10 @@ const patch = (a, loose) => new SemVer(a, loose).patch
 module.exports = patch
 
 
-/***/ }),
+/***/ },
 
-/***/ 5714:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5714
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9321,10 +9337,10 @@ const prerelease = (version, options) => {
 module.exports = prerelease
 
 
-/***/ }),
+/***/ },
 
-/***/ 2173:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2173
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9333,10 +9349,10 @@ const rcompare = (a, b, loose) => compare(b, a, loose)
 module.exports = rcompare
 
 
-/***/ }),
+/***/ },
 
-/***/ 7192:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7192
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9345,10 +9361,10 @@ const rsort = (list, loose) => list.sort((a, b) => compareBuild(b, a, loose))
 module.exports = rsort
 
 
-/***/ }),
+/***/ },
 
-/***/ 8011:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8011
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9364,10 +9380,10 @@ const satisfies = (version, range, options) => {
 module.exports = satisfies
 
 
-/***/ }),
+/***/ },
 
-/***/ 9872:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9872
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9376,10 +9392,10 @@ const sort = (list, loose) => list.sort((a, b) => compareBuild(a, b, loose))
 module.exports = sort
 
 
-/***/ }),
+/***/ },
 
-/***/ 6114:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6114
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9431,10 +9447,10 @@ const isPrerelease = (type) => {
 module.exports = truncate
 
 
-/***/ }),
+/***/ },
 
-/***/ 8780:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8780
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9446,10 +9462,10 @@ const valid = (version, options) => {
 module.exports = valid
 
 
-/***/ }),
+/***/ },
 
-/***/ 2088:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2088
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9546,10 +9562,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5101:
-/***/ ((module) => {
+/***/ 5101
+(module) {
 
 
 
@@ -9568,6 +9584,35 @@ const MAX_SAFE_COMPONENT_LENGTH = 16
 // the shortest version with a build 0.0.0+BUILD.
 const MAX_SAFE_BUILD_LENGTH = MAX_LENGTH - 6
 
+// ECMAScript whitespace and line terminators matched by \s.
+const WHITESPACE_CHARACTERS = [
+  '\t',
+  '\n',
+  '\v',
+  '\f',
+  '\r',
+  ' ',
+  '\u00a0',
+  '\u1680',
+  '\u2000',
+  '\u2001',
+  '\u2002',
+  '\u2003',
+  '\u2004',
+  '\u2005',
+  '\u2006',
+  '\u2007',
+  '\u2008',
+  '\u2009',
+  '\u200a',
+  '\u2028',
+  '\u2029',
+  '\u202f',
+  '\u205f',
+  '\u3000',
+  '\ufeff',
+]
+
 const RELEASE_TYPES = [
   'major',
   'premajor',
@@ -9583,6 +9628,7 @@ module.exports = {
   MAX_SAFE_COMPONENT_LENGTH,
   MAX_SAFE_BUILD_LENGTH,
   MAX_SAFE_INTEGER,
+  WHITESPACE_CHARACTERS,
   RELEASE_TYPES,
   SEMVER_SPEC_VERSION,
   FLAG_INCLUDE_PRERELEASE: 0b001,
@@ -9590,10 +9636,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1159:
-/***/ ((module) => {
+/***/ 1159
+(module) {
 
 
 
@@ -9608,10 +9654,10 @@ const debug = (
 module.exports = debug
 
 
-/***/ }),
+/***/ },
 
-/***/ 3348:
-/***/ ((module) => {
+/***/ 3348
+(module) {
 
 
 
@@ -9644,10 +9690,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1383:
-/***/ ((module) => {
+/***/ 1383
+(module) {
 
 
 
@@ -9693,10 +9739,10 @@ class LRUCache {
 module.exports = LRUCache
 
 
-/***/ }),
+/***/ },
 
-/***/ 356:
-/***/ ((module) => {
+/***/ 356
+(module) {
 
 
 
@@ -9717,10 +9763,10 @@ const parseOptions = options => {
 module.exports = parseOptions
 
 
-/***/ }),
+/***/ },
 
-/***/ 5471:
-/***/ ((module, exports, __nccwpck_require__) => {
+/***/ 5471
+(module, exports, __nccwpck_require__) {
 
 
 
@@ -9947,10 +9993,455 @@ createToken('GTE0', '^\\s*>=\\s*0\\.0\\.0\\s*$')
 createToken('GTE0PRE', '^\\s*>=\\s*0\\.0\\.0-0\\s*$')
 
 
-/***/ }),
+/***/ },
 
-/***/ 2276:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9737
+(module, __unused_webpack_exports, __nccwpck_require__) {
+
+// @ts-check
+
+
+// Reproduce safeRe[COMPARATORTRIM] replacement boundaries, not version
+// validation. Each end-index finder returns an exclusive end, or its start
+// on no match.
+// Positions count from zero. An end of 3 means characters 0, 1, and 2 were read;
+// range.slice(start, end) gives the matched text, not a converted number.
+const {
+  MAX_LENGTH,
+  MAX_SAFE_BUILD_LENGTH,
+  WHITESPACE_CHARACTERS,
+} = __nccwpck_require__(5101)
+
+/**
+ * Remembers the last two rows of digits so their characters need not be reread.
+ * Positions start at -1 until a row has been found.
+ *
+ * @typedef {object} DigitRunCache
+ * @property {number} start The first character of the most recently found row.
+ * @property {number} end The position after that row's last character.
+ * @property {number} previousStart The first character of the previous row.
+ * @property {number} previousEnd The position after the previous row.
+ */
+
+// One entry per UTF-16 code unit keeps membership checks constant-time.
+const whitespace = new Uint8Array(0x10000)
+for (const char of WHITESPACE_CHARACTERS) {
+  whitespace[char.charCodeAt(0)] = 1
+}
+
+/**
+ * Checks whether a character is whitespace, like a space, tab, or newline.
+ * Looking past the end of the string returns false.
+ *
+ * @param {string|undefined} char One character, or undefined past the string's end.
+ * @returns {boolean} Whether the character is whitespace.
+ * @example isWhitespace(' ') // true
+ * @example isWhitespace('1') // false
+ */
+const isWhitespace = char =>
+  char !== undefined && whitespace[char.charCodeAt(0)] === 1
+
+/**
+ * Checks for v, =, or whitespace before the version number.
+ * These are historical version prefixes, not range operators:
+ * < and > are handled separately, as are tilde and caret ranges.
+ *
+ * @param {string|undefined} char One character to check.
+ * @returns {boolean} Whether the character can belong to a version prefix.
+ * @example isVersionPrefix('=') // true
+ * @example isVersionPrefix('>') // false
+ */
+const isVersionPrefix = char =>
+  char === 'v' ||
+  char === '=' ||
+  isWhitespace(char)
+
+/**
+ * Checks whether a character is one of the digits 0 through 9.
+ *
+ * @param {string|undefined} char One character to check.
+ * @returns {boolean} Whether the character is an ASCII digit.
+ * @example isDigit('7') // true
+ * @example isDigit('.') // false
+ */
+const isDigit = char => char !== undefined && char >= '0' && char <= '9'
+
+/**
+ * Checks whether a character is an English letter, uppercase or lowercase.
+ *
+ * @param {string|undefined} char One character to check.
+ * @returns {boolean} Whether the character is an ASCII letter.
+ * @example isLetter('b') // true
+ * @example isLetter('7') // false
+ */
+const isLetter = char =>
+  char !== undefined && (
+    (char >= 'a' && char <= 'z') ||
+    (char >= 'A' && char <= 'Z')
+  )
+
+/**
+ * Checks for a letter, digit, or hyphen: the characters allowed inside
+ * prerelease and build names such as beta-1.
+ *
+ * @param {string|undefined} char One character to check.
+ * @returns {boolean} Whether the character can be part of an identifier.
+ * @example isIdentifierCharacter('-') // true
+ * @example isIdentifierCharacter('.') // false; dots separate identifiers
+ */
+const isIdentifierCharacter = char => isDigit(char) || isLetter(char) || char === '-'
+
+/**
+ * Checks whether a version component can begin here: with a digit or
+ * a wildcard such as x, X, or *.
+ *
+ * @param {string|undefined} char One character to check.
+ * @returns {boolean} Whether a number or wildcard can start with this character.
+ * @example isVersionStart('x') // true
+ * @example isVersionStart('v') // false; v belongs to the prefix
+ */
+const isVersionStart = char =>
+  isDigit(char) ||
+  char === 'x' ||
+  char === 'X' ||
+  char === '*'
+
+/**
+ * Finds the end of a row of digits, but returns no more than limit digits.
+ * Remembers the last two rows so looking at them again does not reread them.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position of the first character to check.
+ * @param {number} limit The most digit characters the returned match can include.
+ * @param {DigitRunCache} digitRuns Shared cache of digit-run positions, updated in place.
+ * @returns {number} The position after the matched digits, or start if none match.
+ * @example findDigitsEndIndex('123abc', 0, 10, digitRuns) // 3, pointing at a
+ * @example findDigitsEndIndex('123abc', 0, 2, digitRuns) // 2, pointing at the unread 3
+ */
+const findDigitsEndIndex = (range, start, limit, digitRuns) => {
+  if (!isDigit(range[start])) {
+    return start
+  }
+  if (start >= digitRuns.start && start < digitRuns.end) {
+    return Math.min(start + limit, digitRuns.end)
+  }
+  if (start >= digitRuns.previousStart && start < digitRuns.previousEnd) {
+    return Math.min(start + limit, digitRuns.previousEnd)
+  }
+  let end = start + 1
+  while (isDigit(range[end])) {
+    end++
+  }
+  // A failed full version can rewind from its second run to its first.
+  digitRuns.previousStart = digitRuns.start
+  digitRuns.previousEnd = digitRuns.end
+  digitRuns.start = start
+  digitRuns.end = end
+  return Math.min(start + limit, end)
+}
+
+/**
+ * Reads a number using the old regex's length and leading-zero rules.
+ * Strict mode reads just the first zero in 012; loose mode can read all three.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position where the number should begin.
+ * @param {boolean} loose Whether to allow leading zeros.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position after the matched digits, not their numeric value.
+ * @example findVersionNumberEndIndex('012', 0, false, digitRuns) // 1
+ * @example findVersionNumberEndIndex('012', 0, true, digitRuns) // 3
+ */
+const findVersionNumberEndIndex = (range, start, loose, digitRuns) => {
+  if (!loose && range[start] === '0') {
+    return start + 1
+  }
+  // Strict syntax allows an initial nonzero digit plus MAX_LENGTH digits.
+  return findDigitsEndIndex(range, start, loose ? MAX_LENGTH : MAX_LENGTH + 1, digitRuns)
+}
+
+/**
+ * Reads one piece of a prerelease name, such as beta or 1 in beta.1.
+ * Tries the letter-or-hyphen form first, then the number-only form.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position where the identifier should begin.
+ * @param {boolean} loose Whether numeric identifiers may have leading zeros.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position after the identifier, or start if none matches.
+ * @example findPrereleaseIdentifierEndIndex('beta.1', 0, false, digitRuns) // 4, at the dot
+ * @example findPrereleaseIdentifierEndIndex('001beta', 0, false, digitRuns) // 7
+ */
+const findPrereleaseIdentifierEndIndex = (range, start, loose, digitRuns) => {
+  const digitsEnd = findDigitsEndIndex(range, start, MAX_LENGTH, digitRuns)
+  // The legacy regex tries a nonnumeric identifier before a numeric one.
+  if (isLetter(range[digitsEnd]) || range[digitsEnd] === '-') {
+    let end = digitsEnd + 1
+    const limit = end + MAX_SAFE_BUILD_LENGTH
+    while (end < limit && isIdentifierCharacter(range[end])) {
+      end++
+    }
+    return end
+  }
+  return findVersionNumberEndIndex(range, start, loose, digitRuns)
+}
+
+/**
+ * Reads a prerelease suffix such as -beta.1, one dot-separated piece at a time.
+ * Loose mode also allows the name without its opening hyphen.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position where the suffix should begin, including -.
+ * @param {boolean} loose Whether the opening hyphen is optional and zeros allowed.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position after the matched suffix, or start if absent.
+ * @example findPrereleaseEndIndex('-beta.1+sha', 0, false, digitRuns) // 7, at the plus
+ * @example findPrereleaseEndIndex('beta', 0, false, digitRuns) // 0; no opening hyphen
+ */
+const findPrereleaseEndIndex = (range, start, loose, digitRuns) => {
+  const hyphen = range[start] === '-'
+  if (!loose && !hyphen) {
+    return start
+  }
+  const identifierStart = start + (hyphen ? 1 : 0)
+  let end = findPrereleaseIdentifierEndIndex(range, identifierStart, loose, digitRuns)
+  if (end === identifierStart) {
+    if (!loose || !hyphen) {
+      return start
+    }
+    // In loose syntax, a lone hyphen can itself be the identifier.
+    end = findPrereleaseIdentifierEndIndex(range, start, loose, digitRuns)
+  }
+  while (range[end] === '.') {
+    const next = findPrereleaseIdentifierEndIndex(range, end + 1, loose, digitRuns)
+    if (next === end + 1) {
+      break
+    }
+    end = next
+  }
+  return end
+}
+
+/**
+ * Reads one build-name piece, such as sha or 123 in +sha.123.
+ * Stops at a disallowed character or the old regex's length limit.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position where the identifier should begin.
+ * @returns {number} The position after the identifier, or start if none matches.
+ * @example findBuildIdentifierEndIndex('sha.123', 0) // 3, at the dot
+ * @example findBuildIdentifierEndIndex('001', 0) // 3; leading zeros are allowed
+ */
+const findBuildIdentifierEndIndex = (range, start) => {
+  let end = start
+  while (end - start < MAX_SAFE_BUILD_LENGTH && isIdentifierCharacter(range[end])) {
+    end++
+  }
+  return end
+}
+
+/**
+ * Reads optional build metadata such as +sha.123.
+ * Leaves the position unchanged if there is no plus sign followed by a name.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position where the opening + should be.
+ * @returns {number} The position after the matched metadata, or start if absent.
+ * @example findBuildEndIndex('+sha.123 <2', 0) // 8, at the space
+ * @example findBuildEndIndex('+', 0) // 0; a plus sign alone is not a match
+ */
+const findBuildEndIndex = (range, start) => {
+  if (range[start] !== '+') {
+    return start
+  }
+  let end = findBuildIdentifierEndIndex(range, start + 1)
+  if (end === start + 1) {
+    return start
+  }
+  while (range[end] === '.') {
+    const next = findBuildIdentifierEndIndex(range, end + 1)
+    if (next === end + 1) {
+      break
+    }
+    end = next
+  }
+  return end
+}
+
+/**
+ * Reads three numbers separated by dots, then any prerelease and build suffixes.
+ * Uses loose rules, so forms such as 01.02.03beta can match here.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position of the first number, after any prefix.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position after the version match, or start if none matches.
+ * @example findLooseFullVersionEndIndex('1.2.3-beta+sha <2', 0, digitRuns) // 14
+ * @example findLooseFullVersionEndIndex('1.2', 0, digitRuns) // 0; needs three numbers
+ */
+const findLooseFullVersionEndIndex = (range, start, digitRuns) => {
+  let end = start
+  for (let component = 0; component < 3; component++) {
+    const next = findVersionNumberEndIndex(range, end, true, digitRuns)
+    if (next === end) {
+      return start
+    }
+    end = next
+    if (component < 2) {
+      if (range[end] !== '.') {
+        return start
+      }
+      end++
+    }
+  }
+  const prereleaseEnd = findPrereleaseEndIndex(range, end, true, digitRuns)
+  return findBuildEndIndex(range, prereleaseEnd)
+}
+
+/**
+ * Reads one component of a partial or wildcard version, such as 2 or x in 2.x.
+ * Numbers use strict leading-zero rules; wildcards take up one character.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position where the component should begin.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position after the component, or start if none matches.
+ * @example findPartialVersionComponentEndIndex('2.x', 0, digitRuns) // 1, at the dot
+ * @example findPartialVersionComponentEndIndex('2.x', 2, digitRuns) // 3, after x
+ */
+const findPartialVersionComponentEndIndex = (range, start, digitRuns) => {
+  if (isDigit(range[start])) {
+    return findVersionNumberEndIndex(range, start, false, digitRuns)
+  }
+  return isVersionStart(range[start]) ? start + 1 : start
+}
+
+/**
+ * Reads up to three components, allowing forms such as 1, 1.2, or 1.x.
+ * After the third component, also reads any strict prerelease and build suffixes.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position of a number or wildcard, after any prefix.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position after the matched version text.
+ * @example findPartialVersionEndIndex('1.x <2', 0, digitRuns) // 3, at the space
+ * @example findPartialVersionEndIndex('1.', 0, digitRuns) // 1; the trailing dot is unread
+ */
+const findPartialVersionEndIndex = (range, start, digitRuns) => {
+  let end = findPartialVersionComponentEndIndex(range, start, digitRuns)
+  for (let component = 0; component < 2; component++) {
+    if (range[end] !== '.') {
+      return end
+    }
+    const next = findPartialVersionComponentEndIndex(range, end + 1, digitRuns)
+    if (next === end + 1) {
+      return end
+    }
+    end = next
+  }
+  const prereleaseEnd = findPrereleaseEndIndex(range, end, false, digitRuns)
+  return findBuildEndIndex(range, prereleaseEnd)
+}
+
+/**
+ * Finds where a version match ends, without deciding whether the range is valid.
+ * Tries a loose full version first, then a partial or wildcard version, just
+ * like the old regex's LOOSEPLAIN and XRANGEPLAIN alternatives.
+ *
+ * @param {string} range The text to read; it is not changed.
+ * @param {number} start The position of a number or wildcard, after any prefix.
+ * @param {DigitRunCache} digitRuns Shared digit-run cache, updated as needed.
+ * @returns {number} The position where scanning the next candidate can resume.
+ * @example findVersionEndIndex('1.2.3 <2', 0, digitRuns) // 5, at the space
+ * @example findVersionEndIndex('1.x <2', 0, digitRuns) // 3, at the space
+ */
+const findVersionEndIndex = (range, start, digitRuns) => {
+  const fullVersionEnd = findLooseFullVersionEndIndex(range, start, digitRuns)
+  return fullVersionEnd !== start
+    ? fullVersionEnd
+    : findPartialVersionEndIndex(range, start, digitRuns)
+}
+
+/**
+ * Finds the one whitespace character the old replacement would remove.
+ * Keeps leading whitespace, skips an optional operator, and checks immediately
+ * after it. Returns -1 if there is nothing to remove.
+ *
+ * @param {string} range The text containing a candidate already found by the caller.
+ * @param {number} matchStart The candidate's position, including leading whitespace.
+ * @returns {number} The position of the removable whitespace, or -1 if absent.
+ * @example findRemovableWhitespaceIndex(' > 1', 0) // 2; keep the space at position 0
+ * @example findRemovableWhitespaceIndex('>1', 0) // -1
+ */
+const findRemovableWhitespaceIndex = (range, matchStart) => {
+  let position = matchStart
+  if (isWhitespace(range[position])) {
+    position++
+  }
+  if (range[position] === '<' || range[position] === '>') {
+    position++
+  }
+  if (range[position] === '=') {
+    position++
+  }
+  return isWhitespace(range[position]) ? position : -1
+}
+
+/**
+ * Joins an operator to its version, turning > 1.2.3 into >1.2.3.
+ * Copies everything else according to the old regex's matching rules.
+ * Moves forward through prefixes and whole versions to avoid repeatedly
+ * searching the same characters on long inputs.
+ *
+ * @param {string} range The range text to process; the original string is unchanged.
+ * @returns {string} The range with matched operator whitespace removed.
+ * @example trimComparatorWhitespace('> 1.2.3 < 2') // '>1.2.3 <2'
+ * @example trimComparatorWhitespace('> invalid') // '> invalid'
+ */
+const trimComparatorWhitespace = range => {
+  let result = ''
+  let copyFrom = 0
+  let cursor = 0
+  const digitRuns = { start: -1, end: -1, previousStart: -1, previousEnd: -1 }
+
+  while (cursor < range.length) {
+    const matchStart = cursor
+    if (range[cursor] === '<' || range[cursor] === '>') {
+      cursor++
+    } else if (!isVersionPrefix(range[cursor]) && !isVersionStart(range[cursor])) {
+      cursor++
+      continue
+    }
+
+    // Consume a v/=/whitespace run once, even when no version follows it.
+    while (cursor < range.length && isVersionPrefix(range[cursor])) {
+      cursor++
+    }
+    if (!isVersionStart(range[cursor])) {
+      continue
+    }
+
+    const whitespacePosition = findRemovableWhitespaceIndex(range, matchStart)
+    if (whitespacePosition !== -1) {
+      result += range.slice(copyFrom, whitespacePosition)
+      copyFrom = whitespacePosition + 1
+    }
+
+    // Skip the entire match, so a prerelease's trailing v cannot be
+    // reconsidered as the prefix of another version.
+    cursor = findVersionEndIndex(range, cursor, digitRuns)
+  }
+
+  return result + range.slice(copyFrom)
+}
+
+module.exports = trimComparatorWhitespace
+
+
+/***/ },
+
+/***/ 2276
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9960,10 +10451,10 @@ const gtr = (version, range, options) => outside(version, range, '>', options)
 module.exports = gtr
 
 
-/***/ }),
+/***/ },
 
-/***/ 3465:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3465
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9976,10 +10467,10 @@ const intersects = (r1, r2, options) => {
 module.exports = intersects
 
 
-/***/ }),
+/***/ },
 
-/***/ 5213:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5213
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -9989,10 +10480,10 @@ const ltr = (version, range, options) => outside(version, range, '<', options)
 module.exports = ltr
 
 
-/***/ }),
+/***/ },
 
-/***/ 3193:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3193
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10023,10 +10514,10 @@ const maxSatisfying = (versions, range, options) => {
 module.exports = maxSatisfying
 
 
-/***/ }),
+/***/ },
 
-/***/ 8595:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8595
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10056,10 +10547,10 @@ const minSatisfying = (versions, range, options) => {
 module.exports = minSatisfying
 
 
-/***/ }),
+/***/ },
 
-/***/ 1866:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1866
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10126,10 +10617,10 @@ const minVersion = (range, loose) => {
 module.exports = minVersion
 
 
-/***/ }),
+/***/ },
 
-/***/ 280:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 280
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10215,10 +10706,10 @@ const outside = (version, range, hilo, options) => {
 module.exports = outside
 
 
-/***/ }),
+/***/ },
 
-/***/ 2028:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2028
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10271,10 +10762,10 @@ module.exports = (versions, range, options) => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1489:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1489
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10527,10 +11018,10 @@ const lowerLT = (a, b, options) => {
 module.exports = subset
 
 
-/***/ }),
+/***/ },
 
-/***/ 4750:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4750
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10544,10 +11035,10 @@ const toComparators = (range, options) =>
 module.exports = toComparators
 
 
-/***/ }),
+/***/ },
 
-/***/ 4737:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4737
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -10564,18 +11055,18 @@ const validRange = (range, options) => {
 module.exports = validRange
 
 
-/***/ }),
+/***/ },
 
-/***/ 770:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 770
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 module.exports = __nccwpck_require__(218);
 
 
-/***/ }),
+/***/ },
 
-/***/ 218:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+/***/ 218
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 
 
@@ -10843,10 +11334,10 @@ if (process.env.NODE_DEBUG && /\btunnel\b/.test(process.env.NODE_DEBUG)) {
 exports.debug = debug; // for test
 
 
-/***/ }),
+/***/ },
 
-/***/ 6752:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6752
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -11086,10 +11577,10 @@ function install () {
 module.exports.install = install
 
 
-/***/ }),
+/***/ },
 
-/***/ 158:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 158
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -11152,10 +11643,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2279:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2279
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -11271,10 +11762,10 @@ function connect (opts, callback) {
 module.exports = connect
 
 
-/***/ }),
+/***/ },
 
-/***/ 6862:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6862
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -11543,10 +12034,10 @@ function pipeline (opts, handler) {
 module.exports = pipeline
 
 
-/***/ }),
+/***/ },
 
-/***/ 4043:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4043
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -11794,10 +12285,10 @@ module.exports = request
 module.exports.RequestHandler = RequestHandler
 
 
-/***/ }),
+/***/ },
 
-/***/ 3560:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3560
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -12071,10 +12562,10 @@ function stream (opts, factory, callback) {
 module.exports = stream
 
 
-/***/ }),
+/***/ },
 
-/***/ 1882:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1882
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -12199,10 +12690,10 @@ function upgrade (opts, callback) {
 module.exports = upgrade
 
 
-/***/ }),
+/***/ },
 
-/***/ 6615:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6615
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -12213,10 +12704,10 @@ module.exports.upgrade = __nccwpck_require__(1882)
 module.exports.connect = __nccwpck_require__(2279)
 
 
-/***/ }),
+/***/ },
 
-/***/ 9927:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9927
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -12835,10 +13326,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4889:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4889
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -13156,10 +13647,10 @@ function headerValueEquals (lhs, rhs) {
 module.exports = MemoryCacheStore
 
 
-/***/ }),
+/***/ },
 
-/***/ 1522:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1522
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -13710,10 +14201,10 @@ function isCompressibleContentType (contentType) {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9136:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9136
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -13915,10 +14406,10 @@ function maybeNormalizeConnectError (err, socket, opts) {
 module.exports = buildConnector
 
 
-/***/ }),
+/***/ },
 
-/***/ 735:
-/***/ ((module) => {
+/***/ 735
+(module) {
 
 
 
@@ -14053,10 +14544,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2414:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2414
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -14287,10 +14778,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 8707:
-/***/ ((module) => {
+/***/ 8707
+(module) {
 
 
 
@@ -14828,10 +15319,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4655:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4655
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -15417,10 +15908,10 @@ function isUndiciFormData (body) {
 module.exports = Request
 
 
-/***/ }),
+/***/ },
 
-/***/ 8082:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8082
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -15846,10 +16337,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1732:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1732
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -16065,10 +16556,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6443:
-/***/ ((module) => {
+/***/ 6443
+(module) {
 
 
 
@@ -16153,10 +16644,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7752:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7752
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -16320,10 +16811,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3440:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3440
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -17362,10 +17853,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7405:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7405
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -17550,10 +18041,10 @@ class Agent extends DispatcherBase {
 module.exports = Agent
 
 
-/***/ }),
+/***/ },
 
-/***/ 837:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 837
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -17774,10 +18265,10 @@ class BalancedPool extends PoolBase {
 module.exports = BalancedPool
 
 
-/***/ }),
+/***/ },
 
-/***/ 637:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 637
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -19625,10 +20116,10 @@ class AsyncWriter {
 module.exports = connectH1
 
 
-/***/ }),
+/***/ },
 
-/***/ 8788:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8788
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -19692,6 +20183,12 @@ const kRefusedStreamRetry = Symbol('refused stream retry')
 // an unbounded connect/refuse/reconnect loop that never settles and starves the
 // event loop.
 const MAX_GOAWAY_REPLAY_ATTEMPTS = 1
+
+// Lower bound on how long a liveness PING may take to be acked. Stream
+// timeouts can be tiny (tens of ms), while an ack on a live connection can take
+// longer than that on a loaded event loop; without a floor a slow but healthy
+// connection would be torn down.
+const MIN_PROBE_TIMEOUT = 1e3
 
 let extractBody
 
@@ -19909,6 +20406,9 @@ function connectH2 (client, socket) {
     // Armed while the peer advertises MAX_CONCURRENT_STREAMS = 0 and we have
     // work that cannot start. See setNoStreamsTimeout.
     noStreamsTimeout: null,
+    // Armed while a PING checks whether the peer is still there after a
+    // stream timed out. See probeHttp2Session.
+    probeTimeout: null,
     // Sockets start out ref'd. Session ref/unref proxies to the socket, so a
     // single cached flag lets us skip redundant uv ref/unref calls, provided
     // every ref/unref of the session or its socket goes through
@@ -19990,6 +20490,11 @@ function connectH2 (client, socket) {
     */
     busy (request) {
       if (session[kRemoteSettings] === false && client[kRunning] > 0) {
+        return true
+      }
+
+      // Do not open streams on a connection that may be dead.
+      if (session[kHTTP2SessionState].probeTimeout != null) {
         return true
       }
 
@@ -20122,6 +20627,60 @@ function onNoStreamsTimeout (session) {
 
   // Drop the unusable session so the next request gets a fresh connection,
   // whose SETTINGS may well allow streams again.
+  session[kError] = err
+  resetHttp2Session(session, err)
+}
+
+// A stream timeout only resets that stream, unlike HTTP/1.1 which destroys the
+// socket. If the connection itself silently died (dropped by a NAT or load
+// balancer, a hung peer), every new stream would time out in turn and the
+// session would never be replaced. Ask the peer for a PING ack within the
+// timeout that just fired (but at least MIN_PROBE_TIMEOUT): if it answers, only
+// that request was slow; if not, drop the session so queued requests move to a
+// fresh connection.
+function probeHttp2Session (session, timeout) {
+  const state = session[kHTTP2SessionState]
+
+  if (state.probeTimeout != null || session.closed || session.destroyed) {
+    return
+  }
+
+  try {
+    session.ping(onHttp2ProbeAck.bind(session))
+  } catch {
+    // The session is going away on its own.
+    return
+  }
+
+  state.probeTimeout = setTimeout(onHttp2ProbeTimeout, Math.max(timeout, MIN_PROBE_TIMEOUT), session).unref()
+}
+
+function clearHttp2ProbeTimeout (session) {
+  const state = session[kHTTP2SessionState]
+
+  if (state?.probeTimeout != null) {
+    clearTimeout(state.probeTimeout)
+    state.probeTimeout = null
+  }
+}
+
+function onHttp2ProbeAck () {
+  if (this[kHTTP2SessionState].probeTimeout == null) {
+    return
+  }
+
+  clearHttp2ProbeTimeout(this)
+  this[kClient][kResume]()
+}
+
+function onHttp2ProbeTimeout (session) {
+  session[kHTTP2SessionState].probeTimeout = null
+
+  if (session.closed || session.destroyed) {
+    return
+  }
+
+  const err = new SocketError('HTTP/2: connection unresponsive', util.getSocketInfo(session[kSocket]))
   session[kError] = err
   resetHttp2Session(session, err)
 }
@@ -20318,6 +20877,7 @@ function onHttp2SessionGoAway (errorCode, lastStreamID) {
 
   clearHttp2IdleTimeout(this)
   clearNoStreamsTimeout(this)
+  clearHttp2ProbeTimeout(this)
 
   if (!this.closed && !this.destroyed) {
     this.close()
@@ -20343,6 +20903,7 @@ function onHttp2SessionClose () {
 
   clearHttp2IdleTimeout(this)
   clearNoStreamsTimeout(this)
+  clearHttp2ProbeTimeout(this)
 
   if (state.ping.interval != null) {
     clearInterval(state.ping.interval)
@@ -21242,9 +21803,14 @@ function onTimeout () {
   // Remove self so timeout doesn't fire again after we handle it
   stream.off('timeout', onTimeout)
 
-  const err = state.responseReceived
-    ? new BodyTimeoutError(`HTTP/2: "stream timeout after ${state.bodyTimeout}"`)
-    : new HeadersTimeoutError(`HTTP/2: "headers timeout after ${state.headersTimeout}"`)
+  const { responseReceived, session, bodyTimeout, headersTimeout } = state
+  const err = responseReceived
+    ? new BodyTimeoutError(`HTTP/2: "stream timeout after ${bodyTimeout}"`)
+    : new HeadersTimeoutError(`HTTP/2: "headers timeout after ${headersTimeout}"`)
+
+  // Probe before aborting: completing the request resumes the queue, which
+  // must not open new streams until the peer has proven it is alive.
+  probeHttp2Session(session, responseReceived ? bodyTimeout : headersTimeout)
   state.abort(err)
 }
 
@@ -21489,10 +22055,10 @@ async function writeIterable (abort, h2stream, body, client, request, socket, co
 module.exports = connectH2
 
 
-/***/ }),
+/***/ },
 
-/***/ 3701:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3701
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -22245,10 +22811,10 @@ function _resume (client, sync) {
 module.exports = Client
 
 
-/***/ }),
+/***/ },
 
-/***/ 1841:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1841
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -22450,10 +23016,10 @@ class DispatcherBase extends Dispatcher {
 module.exports = DispatcherBase
 
 
-/***/ }),
+/***/ },
 
-/***/ 883:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 883
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 const EventEmitter = __nccwpck_require__(8474)
@@ -22515,10 +23081,10 @@ class Dispatcher extends EventEmitter {
 module.exports = Dispatcher
 
 
-/***/ }),
+/***/ },
 
-/***/ 3650:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3650
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -22649,10 +23215,10 @@ class Dispatcher1Wrapper extends Dispatcher {
 module.exports = Dispatcher1Wrapper
 
 
-/***/ }),
+/***/ },
 
-/***/ 3137:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3137
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -22846,10 +23412,10 @@ class EnvHttpProxyAgent extends DispatcherBase {
 module.exports = EnvHttpProxyAgent
 
 
-/***/ }),
+/***/ },
 
-/***/ 4660:
-/***/ ((module) => {
+/***/ 4660
+(module) {
 
 
 
@@ -22988,10 +23554,10 @@ module.exports = class FixedQueue {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6815:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6815
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -23046,10 +23612,10 @@ class H2CClient extends Client {
 module.exports = H2CClient
 
 
-/***/ }),
+/***/ },
 
-/***/ 1969:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1969
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -24117,13 +24683,14 @@ function getMiloEnabled () {
 module.exports = { H1Parser, getMiloEnabled, setMiloEnabled }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2128:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2128
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
+const { AsyncResource } = __nccwpck_require__(6698)
 const { PoolStats } = __nccwpck_require__(6854)
 const DispatcherBase = __nccwpck_require__(1841)
 const FixedQueue = __nccwpck_require__(4660)
@@ -24150,6 +24717,22 @@ const kRetiring = Symbol('retiring clients')
 // Closes every live client, including clients that have been
 // taken out of rotation but are still finishing their own
 // requests.
+// Requests that wait in the Pool queue are dispatched later from whichever
+// callback drains the queue (another request's connect, drain, ...). Capture
+// the caller's async context so Client#dispatch, and the diagnostics channel
+// events it publishes, still run in it.
+class QueuedRequest extends AsyncResource {
+  constructor (opts, handler) {
+    super('UNDICI_POOL_QUEUED_REQUEST')
+    this.opts = opts
+    this.handler = handler
+  }
+
+  dispatch (dispatcher) {
+    return this.runInAsyncScope(dispatcher.dispatch, dispatcher, this.opts, this.handler)
+  }
+}
+
 function closeClients (pool) {
   const closeAll = []
   for (let i = 0; i < pool[kClients].length; i++) {
@@ -24193,7 +24776,7 @@ class PoolBase extends DispatcherBase {
         break
       }
       this[kQueued]--
-      needDrain = !client.dispatch(item.opts, item.handler)
+      needDrain = !item.dispatch(client)
     }
 
     client[kNeedDrain] = needDrain
@@ -24238,7 +24821,7 @@ class PoolBase extends DispatcherBase {
       const item = queue.shift()
       this[kQueued]--
 
-      if (!dispatcher.dispatch(item.opts, item.handler)) {
+      if (!item.dispatch(dispatcher)) {
         dispatcher[kNeedDrain] = true
         this[kOnClientBusy](dispatcher)
         hasDispatcher = this[kHasDispatcher]()
@@ -24352,7 +24935,7 @@ class PoolBase extends DispatcherBase {
 
     if (!dispatcher) {
       this[kNeedDrain] = true
-      this[kQueue].push({ opts, handler })
+      this[kQueue].push(new QueuedRequest(opts, handler))
       this[kQueued]++
     } else if (!dispatcher.dispatch(opts, handler)) {
       dispatcher[kNeedDrain] = true
@@ -24454,10 +25037,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 628:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 628
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -24690,10 +25273,10 @@ class Pool extends PoolBase {
 module.exports = Pool
 
 
-/***/ }),
+/***/ },
 
-/***/ 6672:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6672
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -25115,10 +25698,10 @@ function throwProxyAuthError () {
 module.exports = ProxyAgent
 
 
-/***/ }),
+/***/ },
 
-/***/ 50:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 50
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -25170,10 +25753,10 @@ class RetryAgent extends Dispatcher {
 module.exports = RetryAgent
 
 
-/***/ }),
+/***/ },
 
-/***/ 5520:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5520
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -25346,10 +25929,10 @@ class RoundRobinPool extends PoolBase {
 module.exports = RoundRobinPool
 
 
-/***/ }),
+/***/ },
 
-/***/ 7223:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7223
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -25703,10 +26286,10 @@ class Socks5ProxyAgent extends DispatcherBase {
 module.exports = Socks5ProxyAgent
 
 
-/***/ }),
+/***/ },
 
-/***/ 276:
-/***/ ((module) => {
+/***/ 276
+(module) {
 
 
 
@@ -25743,10 +26326,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2581:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2581
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -25832,10 +26415,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9976:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9976
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -26795,10 +27378,10 @@ function stripNecessaryHeaders (resHeaders, cacheControlDirectives) {
 module.exports = CacheHandler
 
 
-/***/ }),
+/***/ },
 
-/***/ 7133:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7133
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -26936,10 +27519,10 @@ class CacheRevalidationHandler {
 module.exports = CacheRevalidationHandler
 
 
-/***/ }),
+/***/ },
 
-/***/ 8155:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8155
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -27015,10 +27598,10 @@ module.exports = class DecoratorHandler {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3599:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3599
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -27562,10 +28145,10 @@ class DeduplicationHandler {
 module.exports = DeduplicationHandler
 
 
-/***/ }),
+/***/ },
 
-/***/ 8754:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8754
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -27832,10 +28415,10 @@ function cleanRequestHeaders (headers, removeContent, unknownOrigin, stripHeader
 module.exports = RedirectHandler
 
 
-/***/ }),
+/***/ },
 
-/***/ 7816:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7816
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 const assert = __nccwpck_require__(4589)
@@ -28525,10 +29108,10 @@ function buildResumeHeaders (headers, range, etag) {
 module.exports = RetryHandler
 
 
-/***/ }),
+/***/ },
 
-/***/ 5542:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5542
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -29214,10 +29797,10 @@ module.exports = (opts = {}) => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 557:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 557
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -29795,10 +30378,10 @@ function createDecompressInterceptor (options = {}) {
 module.exports = createDecompressInterceptor
 
 
-/***/ }),
+/***/ },
 
-/***/ 7240:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7240
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -29920,10 +30503,10 @@ module.exports = (opts = {}) => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 379:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 379
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 const { isIP } = __nccwpck_require__(7030)
@@ -30520,10 +31103,10 @@ module.exports = interceptorOpts => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 8060:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8060
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -30626,10 +31209,10 @@ function createDumpInterceptor (
 module.exports = createDumpInterceptor
 
 
-/***/ }),
+/***/ },
 
-/***/ 1514:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1514
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -30654,10 +31237,10 @@ function createRedirectInterceptor ({ maxRedirections: defaultMaxRedirections, t
 module.exports = createRedirectInterceptor
 
 
-/***/ }),
+/***/ },
 
-/***/ 8918:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8918
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -30800,10 +31383,10 @@ module.exports = (opts = {}) => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2026:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2026
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 const RetryHandler = __nccwpck_require__(7816)
@@ -30826,10 +31409,10 @@ module.exports = globalOpts => {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2824:
-/***/ ((__unused_webpack_module, exports, __nccwpck_require__) => {
+/***/ 2824
+(__unused_webpack_module, exports, __nccwpck_require__) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -31364,10 +31947,10 @@ exports["default"] = {
 };
 
 
-/***/ }),
+/***/ },
 
-/***/ 3870:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3870
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 /* module decorator */ module = __nccwpck_require__.nmd(module);
 
@@ -31387,10 +31970,10 @@ Object.defineProperty(module, 'exports', {
 })
 
 
-/***/ }),
+/***/ },
 
-/***/ 3434:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3434
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 /* module decorator */ module = __nccwpck_require__.nmd(module);
 
@@ -31410,10 +31993,10 @@ Object.defineProperty(module, 'exports', {
 })
 
 
-/***/ }),
+/***/ },
 
-/***/ 172:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 172
+(__unused_webpack_module, exports) {
 
 
 Object.defineProperty(exports, "__esModule", ({ value: true }));
@@ -31429,10 +32012,10 @@ function enumToMap(obj, filter = [], exceptions = []) {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5997:
-/***/ ((module) => {
+/***/ 5997
+(module) {
 
 const wasmModule = new WebAssembly.Module(
   Buffer.from(
@@ -32438,10 +33021,10 @@ function simple () {
 module.exports = { wasmModule, noop, setup, simple }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9545:
-/***/ ((module) => {
+/***/ 9545
+(module) {
 
 const wasmModule = new WebAssembly.Module(
   Buffer.from(
@@ -33447,10 +34030,10 @@ function simple () {
 module.exports = { wasmModule, noop, setup, simple }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7501:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7501
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -33709,10 +34292,10 @@ class MockAgent extends Dispatcher {
 module.exports = MockAgent
 
 
-/***/ }),
+/***/ },
 
-/***/ 431:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 431
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -33964,10 +34547,10 @@ module.exports.MockCallHistory = MockCallHistory
 module.exports.MockCallHistoryLog = MockCallHistoryLog
 
 
-/***/ }),
+/***/ },
 
-/***/ 7365:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7365
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -34039,10 +34622,10 @@ class MockClient extends Client {
 module.exports = MockClient
 
 
-/***/ }),
+/***/ },
 
-/***/ 2429:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2429
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -34075,11 +34658,12 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1511:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1511
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
+var __webpack_unused_export__;
 
 
 const { getResponseData, buildKey, addMockDispatch } = __nccwpck_require__(3397)
@@ -34306,13 +34890,13 @@ class MockInterceptor {
 }
 
 module.exports.MockInterceptor = MockInterceptor
-module.exports.MockScope = MockScope
+__webpack_unused_export__ = MockScope
 
 
-/***/ }),
+/***/ },
 
-/***/ 4004:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4004
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -34384,10 +34968,10 @@ class MockPool extends Pool {
 module.exports = MockPool
 
 
-/***/ }),
+/***/ },
 
-/***/ 1117:
-/***/ ((module) => {
+/***/ 1117
+(module) {
 
 
 
@@ -34423,10 +35007,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3397:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3397
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -35150,10 +35734,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6142:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6142
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -35200,10 +35784,10 @@ module.exports = class PendingInterceptorsFormatter {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5095:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5095
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -35578,10 +36162,10 @@ class SnapshotAgent extends MockAgent {
 module.exports = SnapshotAgent
 
 
-/***/ }),
+/***/ },
 
-/***/ 3766:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3766
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -36209,10 +36793,10 @@ class SnapshotRecorder {
 module.exports = { SnapshotRecorder, formatRequestKey, createRequestHash, filterHeadersForMatching, filterHeadersForStorage, createHeaderFilters }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9683:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9683
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -36375,10 +36959,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7659:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7659
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -37146,10 +37730,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5453:
-/***/ ((module) => {
+/***/ 5453
+(module) {
 
 
 
@@ -37823,11 +38407,12 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 313:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 313
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
+var __webpack_unused_export__;
 
 
 /** @typedef {`node:${string}`} NodeModuleName */
@@ -37920,13 +38505,13 @@ class RuntimeFeatures {
 const instance = new RuntimeFeatures()
 
 module.exports.runtimeFeatures = instance
-module.exports["default"] = instance
+__webpack_unused_export__ = instance
 
 
-/***/ }),
+/***/ },
 
-/***/ 6854:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6854
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -37962,10 +38547,10 @@ class PoolStats {
 module.exports = { ClientStats, PoolStats }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6603:
-/***/ ((module) => {
+/***/ 6603
+(module) {
 
 
 
@@ -38394,10 +38979,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9634:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9634
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -39272,10 +39857,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3245:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3245
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -39437,10 +40022,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6798:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6798
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -39489,10 +40074,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1276:
-/***/ ((module) => {
+/***/ 1276
+(module) {
 
 
 
@@ -39508,10 +40093,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9061:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9061
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -39726,10 +40311,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1978:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1978
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -40051,10 +40636,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7797:
-/***/ ((module) => {
+/***/ 7797
+(module) {
 
 
 
@@ -40429,10 +41014,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4031:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4031
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 const buffer = __nccwpck_require__(4573)
@@ -41011,10 +41596,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1238:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1238
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -41565,10 +42150,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4811:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4811
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -41632,10 +42217,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4492:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4492
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -42202,10 +42787,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4495:
-/***/ ((module) => {
+/***/ 4495
+(module) {
 
 
 
@@ -42340,10 +42925,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1900:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1900
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -42943,10 +43528,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 116:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 116
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -43544,10 +44129,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5910:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5910
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -43823,10 +44408,10 @@ function makeEntry (name, value, filename) {
 module.exports = { FormData, makeEntry, setFormDataState, getFormDataBoundary }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1059:
-/***/ ((module) => {
+/***/ 1059
+(module) {
 
 
 
@@ -43870,10 +44455,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 660:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 660
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 // https://github.com/Ethan-Arrowood/undici-fetch
 
@@ -44599,10 +45184,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 4398:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 4398
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 // https://github.com/Ethan-Arrowood/undici-fetch
 
@@ -47063,10 +47648,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9967:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9967
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 /* globals AbortController */
 
@@ -48209,10 +48794,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9051:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9051
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -48854,10 +49439,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3168:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3168
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -50391,10 +50976,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 8116:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8116
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -50642,10 +51227,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5082:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5082
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -50956,10 +51541,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 7879:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 7879
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -51955,10 +52540,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6897:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6897
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -52312,10 +52897,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 736:
-/***/ ((module) => {
+/***/ 736
+(module) {
 
 
 
@@ -52445,10 +53030,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 5188:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 5188
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -52800,10 +53385,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3264:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3264
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -52934,10 +53519,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 9469:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 9469
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -53046,10 +53631,10 @@ class PerMessageDeflate {
 module.exports = { PerMessageDeflate }
 
 
-/***/ }),
+/***/ },
 
-/***/ 1652:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 1652
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -53583,10 +54168,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3900:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3900
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -53699,10 +54284,10 @@ function toBuffer (data, hint) {
 module.exports = { SendQueue }
 
 
-/***/ }),
+/***/ },
 
-/***/ 6919:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 6919
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -53813,10 +54398,10 @@ Object.defineProperties(WebSocketError.prototype, {
 module.exports = { WebSocketError, createUnvalidatedWebSocketError }
 
 
-/***/ }),
+/***/ },
 
-/***/ 2873:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 2873
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -54331,10 +54916,10 @@ webidl.converters.WebSocketStreamWrite = function (V) {
 module.exports = { WebSocketStream }
 
 
-/***/ }),
+/***/ },
 
-/***/ 8625:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 8625
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -54685,10 +55270,10 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 3726:
-/***/ ((module, __unused_webpack_exports, __nccwpck_require__) => {
+/***/ 3726
+(module, __unused_webpack_exports, __nccwpck_require__) {
 
 
 
@@ -55475,249 +56060,249 @@ module.exports = {
 }
 
 
-/***/ }),
+/***/ },
 
-/***/ 75:
-/***/ ((module) => {
+/***/ 75
+(module) {
 
 module.exports = eval("require")("supports-color");
 
 
-/***/ }),
+/***/ },
 
-/***/ 2613:
-/***/ ((module) => {
+/***/ 2613
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("assert");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("assert");
 
-/***/ }),
+/***/ },
 
-/***/ 4434:
-/***/ ((module) => {
+/***/ 4434
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("events");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("events");
 
-/***/ }),
+/***/ },
 
-/***/ 8611:
-/***/ ((module) => {
+/***/ 8611
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("http");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("http");
 
-/***/ }),
+/***/ },
 
-/***/ 5692:
-/***/ ((module) => {
+/***/ 5692
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("https");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("https");
 
-/***/ }),
+/***/ },
 
-/***/ 9278:
-/***/ ((module) => {
+/***/ 9278
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("net");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("net");
 
-/***/ }),
+/***/ },
 
-/***/ 4589:
-/***/ ((module) => {
+/***/ 4589
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:assert");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:assert");
 
-/***/ }),
+/***/ },
 
-/***/ 6698:
-/***/ ((module) => {
+/***/ 6698
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:async_hooks");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:async_hooks");
 
-/***/ }),
+/***/ },
 
-/***/ 4573:
-/***/ ((module) => {
+/***/ 4573
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:buffer");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:buffer");
 
-/***/ }),
+/***/ },
 
-/***/ 7540:
-/***/ ((module) => {
+/***/ 7540
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:console");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:console");
 
-/***/ }),
+/***/ },
 
-/***/ 7598:
-/***/ ((module) => {
+/***/ 7598
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:crypto");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:crypto");
 
-/***/ }),
+/***/ },
 
-/***/ 3053:
-/***/ ((module) => {
+/***/ 3053
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:diagnostics_channel");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:diagnostics_channel");
 
-/***/ }),
+/***/ },
 
-/***/ 610:
-/***/ ((module) => {
+/***/ 610
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:dns");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:dns");
 
-/***/ }),
+/***/ },
 
-/***/ 8474:
-/***/ ((module) => {
+/***/ 8474
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:events");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:events");
 
-/***/ }),
+/***/ },
 
-/***/ 1455:
-/***/ ((module) => {
+/***/ 1455
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:fs/promises");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:fs/promises");
 
-/***/ }),
+/***/ },
 
-/***/ 7067:
-/***/ ((module) => {
+/***/ 7067
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:http");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:http");
 
-/***/ }),
+/***/ },
 
-/***/ 2467:
-/***/ ((module) => {
+/***/ 2467
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:http2");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:http2");
 
-/***/ }),
+/***/ },
 
-/***/ 7030:
-/***/ ((module) => {
+/***/ 7030
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:net");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:net");
 
-/***/ }),
+/***/ },
 
-/***/ 6760:
-/***/ ((module) => {
+/***/ 6760
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:path");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:path");
 
-/***/ }),
+/***/ },
 
-/***/ 643:
-/***/ ((module) => {
+/***/ 643
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:perf_hooks");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:perf_hooks");
 
-/***/ }),
+/***/ },
 
-/***/ 1792:
-/***/ ((module) => {
+/***/ 1792
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:querystring");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:querystring");
 
-/***/ }),
+/***/ },
 
-/***/ 99:
-/***/ ((module) => {
+/***/ 99
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:sqlite");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:sqlite");
 
-/***/ }),
+/***/ },
 
-/***/ 7075:
-/***/ ((module) => {
+/***/ 7075
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:stream");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:stream");
 
-/***/ }),
+/***/ },
 
-/***/ 7830:
-/***/ ((module) => {
+/***/ 7830
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:stream/web");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:stream/web");
 
-/***/ }),
+/***/ },
 
-/***/ 7997:
-/***/ ((module) => {
+/***/ 7997
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:timers");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:timers");
 
-/***/ }),
+/***/ },
 
-/***/ 1692:
-/***/ ((module) => {
+/***/ 1692
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:tls");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:tls");
 
-/***/ }),
+/***/ },
 
-/***/ 3136:
-/***/ ((module) => {
+/***/ 3136
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:url");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:url");
 
-/***/ }),
+/***/ },
 
-/***/ 7975:
-/***/ ((module) => {
+/***/ 7975
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:util");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:util");
 
-/***/ }),
+/***/ },
 
-/***/ 3429:
-/***/ ((module) => {
+/***/ 3429
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:util/types");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:util/types");
 
-/***/ }),
+/***/ },
 
-/***/ 5919:
-/***/ ((module) => {
+/***/ 5919
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:worker_threads");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:worker_threads");
 
-/***/ }),
+/***/ },
 
-/***/ 8522:
-/***/ ((module) => {
+/***/ 8522
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:zlib");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("node:zlib");
 
-/***/ }),
+/***/ },
 
-/***/ 4756:
-/***/ ((module) => {
+/***/ 4756
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("tls");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("tls");
 
-/***/ }),
+/***/ },
 
-/***/ 2018:
-/***/ ((module) => {
+/***/ 2018
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("tty");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("tty");
 
-/***/ }),
+/***/ },
 
-/***/ 9023:
-/***/ ((module) => {
+/***/ 9023
+(module) {
 
-module.exports = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("util");
+module.exports = __WEBPACK_EXTERNAL_createRequire_require("util");
 
-/***/ }),
+/***/ },
 
-/***/ 4649:
-/***/ ((__unused_webpack_module, exports) => {
+/***/ 4649
+(__unused_webpack_module, exports) {
 
 var __webpack_unused_export__;
 
@@ -55897,7 +56482,7 @@ function qstring(str) {
 }
 //# sourceMappingURL=index.js.map
 
-/***/ })
+/***/ }
 
 /******/ });
 /************************************************************************/
@@ -55962,7 +56547,7 @@ function qstring(str) {
 /******/ 		__nccwpck_require__.r(ns);
 /******/ 		var def = {};
 /******/ 		leafPrototypes = leafPrototypes || [null, getProto({}), getProto([]), getProto(getProto)];
-/******/ 		for(var current = mode & 2 && value; typeof current == 'object' && !~leafPrototypes.indexOf(current); current = getProto(current)) {
+/******/ 		for(var current = mode & 2 && value; (typeof current == 'object' || typeof current == 'function') && !~leafPrototypes.indexOf(current); current = getProto(current)) {
 /******/ 			Object.getOwnPropertyNames(current).forEach((key) => (def[key] = () => (value[key])));
 /******/ 		}
 /******/ 		def['default'] = () => (value);
@@ -56042,22 +56627,22 @@ function qstring(str) {
 /******/ 	};
 /******/ 	
 /******/ 	var installChunk = (data) => {
-/******/ 		var {ids, modules, runtime} = data;
+/******/ 		var {__webpack_esm_ids__, __webpack_esm_modules__, __webpack_esm_runtime__} = data;
 /******/ 		// add "modules" to the modules object,
 /******/ 		// then flag all "ids" as loaded and fire callback
 /******/ 		var moduleId, chunkId, i = 0;
-/******/ 		for(moduleId in modules) {
-/******/ 			if(__nccwpck_require__.o(modules, moduleId)) {
-/******/ 				__nccwpck_require__.m[moduleId] = modules[moduleId];
+/******/ 		for(moduleId in __webpack_esm_modules__) {
+/******/ 			if(__nccwpck_require__.o(__webpack_esm_modules__, moduleId)) {
+/******/ 				__nccwpck_require__.m[moduleId] = __webpack_esm_modules__[moduleId];
 /******/ 			}
 /******/ 		}
-/******/ 		if(runtime) runtime(__nccwpck_require__);
-/******/ 		for(;i < ids.length; i++) {
-/******/ 			chunkId = ids[i];
+/******/ 		if(__webpack_esm_runtime__) __webpack_esm_runtime__(__nccwpck_require__);
+/******/ 		for(;i < __webpack_esm_ids__.length; i++) {
+/******/ 			chunkId = __webpack_esm_ids__[i];
 /******/ 			if(__nccwpck_require__.o(installedChunks, chunkId) && installedChunks[chunkId]) {
 /******/ 				installedChunks[chunkId][0]();
 /******/ 			}
-/******/ 			installedChunks[ids[i]] = 0;
+/******/ 			installedChunks[__webpack_esm_ids__[i]] = 0;
 /******/ 		}
 /******/ 	
 /******/ 	}
@@ -56091,21 +56676,23 @@ function qstring(str) {
 /******/ 	// no external install chunk
 /******/ 	
 /******/ 	// no on chunks loaded
+/******/ 	// no HMR
+/******/ 	
+/******/ 	// no HMR manifest
 /******/ })();
 /******/ 
 /************************************************************************/
-var __webpack_exports__ = {};
 
-;// CONCATENATED MODULE: external "os"
-const external_os_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("os");
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/utils.js
+;// external "os"
+
+;// ./node_modules/@actions/core/lib/utils.js
 // We use any as a valid input type
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /**
  * Sanitizes an input into a string so it can be passed into issueCommand safely
  * @param input input to sanitize into a string
  */
-function utils_toCommandValue(input) {
+function toCommandValue(input) {
     if (input === null || input === undefined) {
         return '';
     }
@@ -56120,7 +56707,7 @@ function utils_toCommandValue(input) {
  * @returns The command properties to send with the actual annotation command
  * See IssueCommandProperties: https://github.com/actions/runner/blob/main/src/Runner.Worker/ActionCommandManager.cs#L646
  */
-function utils_toCommandProperties(annotationProperties) {
+function toCommandProperties(annotationProperties) {
     if (!Object.keys(annotationProperties).length) {
         return {};
     }
@@ -56134,7 +56721,7 @@ function utils_toCommandProperties(annotationProperties) {
     };
 }
 //# sourceMappingURL=utils.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/command.js
+;// ./node_modules/@actions/core/lib/command.js
 
 
 /**
@@ -56170,12 +56757,12 @@ function utils_toCommandProperties(annotationProperties) {
  * This is an internal utility function that powers the public API functions
  * such as setSecret, warning, error, and exportVariable.
  */
-function command_issueCommand(command, properties, message) {
+function issueCommand(command, properties, message) {
     const cmd = new Command(command, properties, message);
-    process.stdout.write(cmd.toString() + external_os_namespaceObject.EOL);
+    process.stdout.write(cmd.toString() + __WEBPACK_EXTERNAL_MODULE_os_EOL__);
 }
-function command_issue(name, message = '') {
-    command_issueCommand(name, {}, message);
+function issue(name, message = '') {
+    issueCommand(name, {}, message);
 }
 const CMD_STRING = '::';
 class Command {
@@ -56212,13 +56799,13 @@ class Command {
     }
 }
 function escapeData(s) {
-    return utils_toCommandValue(s)
+    return toCommandValue(s)
         .replace(/%/g, '%25')
         .replace(/\r/g, '%0D')
         .replace(/\n/g, '%0A');
 }
 function escapeProperty(s) {
-    return utils_toCommandValue(s)
+    return toCommandValue(s)
         .replace(/%/g, '%25')
         .replace(/\r/g, '%0D')
         .replace(/\n/g, '%0A')
@@ -56226,11 +56813,11 @@ function escapeProperty(s) {
         .replace(/,/g, '%2C');
 }
 //# sourceMappingURL=command.js.map
-;// CONCATENATED MODULE: external "crypto"
-const external_crypto_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("crypto");
-;// CONCATENATED MODULE: external "fs"
-const external_fs_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("fs");
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/file-command.js
+;// external "crypto"
+
+;// external "fs"
+
+;// ./node_modules/@actions/core/lib/file-command.js
 // For internal use, subject to change.
 // We use any as a valid input type
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -56238,21 +56825,21 @@ const external_fs_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta
 
 
 
-function file_command_issueFileCommand(command, message) {
+function issueFileCommand(command, message) {
     const filePath = process.env[`GITHUB_${command}`];
     if (!filePath) {
         throw new Error(`Unable to find environment variable for file command ${command}`);
     }
-    if (!external_fs_namespaceObject.existsSync(filePath)) {
+    if (!__WEBPACK_EXTERNAL_MODULE_fs_existsSync__(filePath)) {
         throw new Error(`Missing file at path: ${filePath}`);
     }
-    external_fs_namespaceObject.appendFileSync(filePath, `${utils_toCommandValue(message)}${external_os_namespaceObject.EOL}`, {
+    __WEBPACK_EXTERNAL_MODULE_fs_appendFileSync__(filePath, `${toCommandValue(message)}${__WEBPACK_EXTERNAL_MODULE_os_EOL__}`, {
         encoding: 'utf8'
     });
 }
-function file_command_prepareKeyValueMessage(key, value) {
-    const delimiter = `ghadelimiter_${external_crypto_namespaceObject.randomUUID()}`;
-    const convertedValue = utils_toCommandValue(value);
+function prepareKeyValueMessage(key, value) {
+    const delimiter = `ghadelimiter_${__WEBPACK_EXTERNAL_MODULE_crypto_randomUUID__()}`;
+    const convertedValue = toCommandValue(value);
     // These should realistically never happen, but just in case someone finds a
     // way to exploit uuid generation let's not allow keys or values that contain
     // the delimiter.
@@ -56262,16 +56849,16 @@ function file_command_prepareKeyValueMessage(key, value) {
     if (convertedValue.includes(delimiter)) {
         throw new Error(`Unexpected input: value should not contain the delimiter "${delimiter}"`);
     }
-    return `${key}<<${delimiter}${external_os_namespaceObject.EOL}${convertedValue}${external_os_namespaceObject.EOL}${delimiter}`;
+    return `${key}<<${delimiter}${__WEBPACK_EXTERNAL_MODULE_os_EOL__}${convertedValue}${__WEBPACK_EXTERNAL_MODULE_os_EOL__}${delimiter}`;
 }
 //# sourceMappingURL=file-command.js.map
-;// CONCATENATED MODULE: external "path"
-const external_path_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("path");
-// EXTERNAL MODULE: external "http"
-var external_http_ = __nccwpck_require__(8611);
-// EXTERNAL MODULE: external "https"
-var external_https_ = __nccwpck_require__(5692);
-;// CONCATENATED MODULE: ./node_modules/@actions/http-client/lib/proxy.js
+;// external "path"
+
+;// external "http"
+
+;// external "https"
+
+;// ./node_modules/@actions/http-client/lib/proxy.js
 function getProxyUrl(reqUrl) {
     const usingSsl = reqUrl.protocol === 'https:';
     if (checkBypass(reqUrl)) {
@@ -56363,10 +56950,15 @@ class DecodedURL extends URL {
 }
 //# sourceMappingURL=proxy.js.map
 // EXTERNAL MODULE: ./node_modules/tunnel/index.js
-var node_modules_tunnel = __nccwpck_require__(770);
+var tunnel = __nccwpck_require__(770);
 // EXTERNAL MODULE: ./node_modules/undici/index.js
 var undici = __nccwpck_require__(6752);
-;// CONCATENATED MODULE: ./node_modules/@actions/http-client/lib/index.js
+;// ./node_modules/@actions/http-client/lib/index.js
+/* unused harmony import specifier */ var http;
+/* unused harmony import specifier */ var https;
+/* unused harmony import specifier */ var pm;
+/* unused harmony import specifier */ var lib_tunnel;
+/* unused harmony import specifier */ var ProxyAgent;
 /* eslint-disable @typescript-eslint/no-explicit-any */
 var __awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
@@ -56487,7 +57079,7 @@ function isHttps(requestUrl) {
     const parsedUrl = new URL(requestUrl);
     return parsedUrl.protocol === 'https:';
 }
-class lib_HttpClient {
+class HttpClient {
     constructor(userAgent, handlers, requestOptions) {
         this._ignoreSslError = false;
         this._allowRedirects = true;
@@ -56929,10 +57521,10 @@ class lib_HttpClient {
             let tunnelAgent;
             const overHttps = proxyUrl.protocol === 'https:';
             if (usingSsl) {
-                tunnelAgent = overHttps ? tunnel.httpsOverHttps : tunnel.httpsOverHttp;
+                tunnelAgent = overHttps ? lib_tunnel.httpsOverHttps : lib_tunnel.httpsOverHttp;
             }
             else {
-                tunnelAgent = overHttps ? tunnel.httpOverHttps : tunnel.httpOverHttp;
+                tunnelAgent = overHttps ? lib_tunnel.httpOverHttps : lib_tunnel.httpOverHttp;
             }
             agent = tunnelAgent(agentOptions);
             this._proxyAgent = agent;
@@ -57063,7 +57655,7 @@ class lib_HttpClient {
 }
 const lowercaseKeys = (obj) => Object.keys(obj).reduce((c, k) => ((c[k.toLowerCase()] = obj[k]), c), {});
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/http-client/lib/auth.js
+;// ./node_modules/@actions/http-client/lib/auth.js
 var auth_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -57094,7 +57686,7 @@ class BasicCredentialHandler {
         });
     }
 }
-class auth_BearerCredentialHandler {
+class BearerCredentialHandler {
     constructor(token) {
         this.token = token;
     }
@@ -57139,7 +57731,11 @@ class PersonalAccessTokenCredentialHandler {
     }
 }
 //# sourceMappingURL=auth.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/oidc-utils.js
+;// ./node_modules/@actions/core/lib/oidc-utils.js
+/* unused harmony import specifier */ var oidc_utils_HttpClient;
+/* unused harmony import specifier */ var oidc_utils_BearerCredentialHandler;
+/* unused harmony import specifier */ var debug;
+/* unused harmony import specifier */ var setSecret;
 var oidc_utils_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -57152,13 +57748,13 @@ var oidc_utils_awaiter = (undefined && undefined.__awaiter) || function (thisArg
 
 
 
-class oidc_utils_OidcClient {
+class OidcClient {
     static createHttpClient(allowRetry = true, maxRetry = 10) {
         const requestOptions = {
             allowRetries: allowRetry,
             maxRetries: maxRetry
         };
-        return new HttpClient('actions/oidc-client', [new BearerCredentialHandler(oidc_utils_OidcClient.getRequestToken())], requestOptions);
+        return new oidc_utils_HttpClient('actions/oidc-client', [new oidc_utils_BearerCredentialHandler(OidcClient.getRequestToken())], requestOptions);
     }
     static getRequestToken() {
         const token = process.env['ACTIONS_ID_TOKEN_REQUEST_TOKEN'];
@@ -57177,7 +57773,7 @@ class oidc_utils_OidcClient {
     static getCall(id_token_url) {
         return oidc_utils_awaiter(this, void 0, void 0, function* () {
             var _a;
-            const httpclient = oidc_utils_OidcClient.createHttpClient();
+            const httpclient = OidcClient.createHttpClient();
             const res = yield httpclient
                 .getJson(id_token_url)
                 .catch(error => {
@@ -57196,13 +57792,13 @@ class oidc_utils_OidcClient {
         return oidc_utils_awaiter(this, void 0, void 0, function* () {
             try {
                 // New ID Token is requested from action service
-                let id_token_url = oidc_utils_OidcClient.getIDTokenUrl();
+                let id_token_url = OidcClient.getIDTokenUrl();
                 if (audience) {
                     const encodedAudience = encodeURIComponent(audience);
                     id_token_url = `${id_token_url}&audience=${encodedAudience}`;
                 }
                 debug(`ID token url is ${id_token_url}`);
-                const id_token = yield oidc_utils_OidcClient.getCall(id_token_url);
+                const id_token = yield OidcClient.getCall(id_token_url);
                 setSecret(id_token);
                 return id_token;
             }
@@ -57213,7 +57809,7 @@ class oidc_utils_OidcClient {
     }
 }
 //# sourceMappingURL=oidc-utils.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/summary.js
+;// ./node_modules/@actions/core/lib/summary.js
 var summary_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -57225,7 +57821,7 @@ var summary_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _
 };
 
 
-const { access, appendFile, writeFile } = external_fs_namespaceObject.promises;
+const { access, appendFile, writeFile } = __WEBPACK_EXTERNAL_MODULE_fs_promises__;
 const SUMMARY_ENV_VAR = 'GITHUB_STEP_SUMMARY';
 const SUMMARY_DOCS_URL = 'https://docs.github.com/actions/using-workflows/workflow-commands-for-github-actions#adding-a-job-summary';
 class Summary {
@@ -57248,7 +57844,7 @@ class Summary {
                 throw new Error(`Unable to find environment variable for $${SUMMARY_ENV_VAR}. Check if your runtime environment supports job summaries.`);
             }
             try {
-                yield access(pathFromEnv, external_fs_namespaceObject.constants.R_OK | external_fs_namespaceObject.constants.W_OK);
+                yield access(pathFromEnv, __WEBPACK_EXTERNAL_MODULE_fs_constants__.R_OK | __WEBPACK_EXTERNAL_MODULE_fs_constants__.W_OK);
             }
             catch (_a) {
                 throw new Error(`Unable to access summary file: '${pathFromEnv}'. Check if the file has correct read/write permissions.`);
@@ -57344,7 +57940,7 @@ class Summary {
      * @returns {Summary} summary instance
      */
     addEOL() {
-        return this.addRaw(external_os_namespaceObject.EOL);
+        return this.addRaw(__WEBPACK_EXTERNAL_MODULE_os_EOL__);
     }
     /**
      * Adds an HTML codeblock to the summary buffer
@@ -57494,7 +58090,8 @@ const _summary = new Summary();
 const markdownSummary = (/* unused pure expression or super */ null && (_summary));
 const summary = (/* unused pure expression or super */ null && (_summary));
 //# sourceMappingURL=summary.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/path-utils.js
+;// ./node_modules/@actions/core/lib/path-utils.js
+/* unused harmony import specifier */ var path;
 
 /**
  * toPosixPath converts the given path to the posix form. On Windows, \\ will be
@@ -57528,15 +58125,16 @@ function toPlatformPath(pth) {
     return pth.replace(/[/\\]/g, path.sep);
 }
 //# sourceMappingURL=path-utils.js.map
-;// CONCATENATED MODULE: external "string_decoder"
-const external_string_decoder_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("string_decoder");
-// EXTERNAL MODULE: external "events"
-var external_events_ = __nccwpck_require__(4434);
-;// CONCATENATED MODULE: external "child_process"
-const external_child_process_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("child_process");
-// EXTERNAL MODULE: external "assert"
-var external_assert_ = __nccwpck_require__(2613);
-;// CONCATENATED MODULE: ./node_modules/@actions/io/lib/io-util.js
+;// external "string_decoder"
+
+;// external "events"
+
+;// external "child_process"
+
+;// external "assert"
+
+;// ./node_modules/@actions/io/lib/io-util.js
+/* unused harmony import specifier */ var fs;
 var io_util_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -57548,7 +58146,7 @@ var io_util_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _
 };
 
 
-const { chmod, copyFile, lstat, mkdir, open: io_util_open, readdir, rename, rm, rmdir, stat, symlink, unlink } = external_fs_namespaceObject.promises;
+const { chmod, copyFile, lstat, mkdir, open: io_util_open, readdir, rename, rm, rmdir, stat, symlink, unlink } = __WEBPACK_EXTERNAL_MODULE_fs_promises__;
 // export const {open} = 'fs'
 const IS_WINDOWS = process.platform === 'win32';
 /**
@@ -57575,7 +58173,7 @@ function readlink(fsPath) {
 }
 // See https://github.com/nodejs/node/blob/d0153aee367422d0858105abec186da4dff0a0c5/deps/uv/include/uv/win.h#L691
 const UV_FS_O_EXLOCK = 0x10000000;
-const READONLY = external_fs_namespaceObject.constants.O_RDONLY;
+const READONLY = __WEBPACK_EXTERNAL_MODULE_fs_constants__.O_RDONLY;
 function exists(fsPath) {
     return io_util_awaiter(this, void 0, void 0, function* () {
         try {
@@ -57633,7 +58231,7 @@ function tryGetExecutablePath(filePath, extensions) {
         if (stats && stats.isFile()) {
             if (IS_WINDOWS) {
                 // on Windows, test for valid extension
-                const upperExt = external_path_namespaceObject.extname(filePath).toUpperCase();
+                const upperExt = __WEBPACK_EXTERNAL_MODULE_path_extname__(filePath).toUpperCase();
                 if (extensions.some(validExt => validExt.toUpperCase() === upperExt)) {
                     return filePath;
                 }
@@ -57662,11 +58260,11 @@ function tryGetExecutablePath(filePath, extensions) {
                 if (IS_WINDOWS) {
                     // preserve the case of the actual file (since an extension was appended)
                     try {
-                        const directory = external_path_namespaceObject.dirname(filePath);
-                        const upperName = external_path_namespaceObject.basename(filePath).toUpperCase();
+                        const directory = __WEBPACK_EXTERNAL_MODULE_path_dirname__(filePath);
+                        const upperName = __WEBPACK_EXTERNAL_MODULE_path_basename__(filePath).toUpperCase();
                         for (const actualName of yield readdir(directory)) {
                             if (upperName === actualName.toUpperCase()) {
-                                filePath = external_path_namespaceObject.join(directory, actualName);
+                                filePath = __WEBPACK_EXTERNAL_MODULE_path_join__(directory, actualName);
                                 break;
                             }
                         }
@@ -57716,7 +58314,10 @@ function getCmdPath() {
     return (_a = process.env['COMSPEC']) !== null && _a !== void 0 ? _a : `cmd.exe`;
 }
 //# sourceMappingURL=io-util.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/io/lib/io.js
+;// ./node_modules/@actions/io/lib/io.js
+/* unused harmony import specifier */ var ok;
+/* unused harmony import specifier */ var io_path;
+/* unused harmony import specifier */ var ioUtil;
 var io_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -57747,7 +58348,7 @@ function cp(source_1, dest_1) {
         }
         // If dest is an existing directory, should copy inside.
         const newDest = destStat && destStat.isDirectory() && copySourceDirectory
-            ? path.join(dest, path.basename(source))
+            ? io_path.join(dest, io_path.basename(source))
             : dest;
         if (!(yield ioUtil.exists(source))) {
             throw new Error(`no such file or directory: ${source}`);
@@ -57762,7 +58363,7 @@ function cp(source_1, dest_1) {
             }
         }
         else {
-            if (path.relative(source, newDest) === '') {
+            if (io_path.relative(source, newDest) === '') {
                 // a file cannot be copied to itself
                 throw new Error(`'${newDest}' and '${source}' are the same file`);
             }
@@ -57783,7 +58384,7 @@ function mv(source_1, dest_1) {
             let destExists = true;
             if (yield ioUtil.isDirectory(dest)) {
                 // If dest is directory copy src into dest
-                dest = path.join(dest, path.basename(source));
+                dest = io_path.join(dest, io_path.basename(source));
                 destExists = yield ioUtil.exists(dest);
             }
             if (destExists) {
@@ -57795,7 +58396,7 @@ function mv(source_1, dest_1) {
                 }
             }
         }
-        yield mkdirP(path.dirname(dest));
+        yield mkdirP(io_path.dirname(dest));
         yield ioUtil.rename(source, dest);
     });
 }
@@ -57886,7 +58487,7 @@ function findInPath(tool) {
         // build the list of extensions to try
         const extensions = [];
         if (IS_WINDOWS && process.env['PATHEXT']) {
-            for (const extension of process.env['PATHEXT'].split(external_path_namespaceObject.delimiter)) {
+            for (const extension of process.env['PATHEXT'].split(__WEBPACK_EXTERNAL_MODULE_path_delimiter__)) {
                 if (extension) {
                     extensions.push(extension);
                 }
@@ -57901,7 +58502,7 @@ function findInPath(tool) {
             return [];
         }
         // if any path separators, return empty
-        if (tool.includes(external_path_namespaceObject.sep)) {
+        if (tool.includes(__WEBPACK_EXTERNAL_MODULE_path_sep__)) {
             return [];
         }
         // build the list of directories
@@ -57912,7 +58513,7 @@ function findInPath(tool) {
         // across platforms.
         const directories = [];
         if (process.env.PATH) {
-            for (const p of process.env.PATH.split(external_path_namespaceObject.delimiter)) {
+            for (const p of process.env.PATH.split(__WEBPACK_EXTERNAL_MODULE_path_delimiter__)) {
                 if (p) {
                     directories.push(p);
                 }
@@ -57921,7 +58522,7 @@ function findInPath(tool) {
         // find all matches
         const matches = [];
         for (const directory of directories) {
-            const filePath = yield tryGetExecutablePath(external_path_namespaceObject.join(directory, tool), extensions);
+            const filePath = yield tryGetExecutablePath(__WEBPACK_EXTERNAL_MODULE_path_join__(directory, tool), extensions);
             if (filePath) {
                 matches.push(filePath);
             }
@@ -57988,9 +58589,9 @@ function io_copyFile(srcFile, destFile, force) {
     });
 }
 //# sourceMappingURL=io.js.map
-;// CONCATENATED MODULE: external "timers"
-const external_timers_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("timers");
-;// CONCATENATED MODULE: ./node_modules/@actions/exec/lib/toolrunner.js
+;// external "timers"
+
+;// ./node_modules/@actions/exec/lib/toolrunner.js
 var toolrunner_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -58012,7 +58613,7 @@ const toolrunner_IS_WINDOWS = process.platform === 'win32';
 /*
  * Class for running command line tools. Handles quoting and arg parsing in a platform agnostic way.
  */
-class ToolRunner extends external_events_.EventEmitter {
+class ToolRunner extends __WEBPACK_EXTERNAL_MODULE_events_EventEmitter__ {
     constructor(toolPath, args, options) {
         super();
         if (!toolPath) {
@@ -58068,13 +58669,13 @@ class ToolRunner extends external_events_.EventEmitter {
     _processLineBuffer(data, strBuffer, onLine) {
         try {
             let s = strBuffer + data.toString();
-            let n = s.indexOf(external_os_namespaceObject.EOL);
+            let n = s.indexOf(__WEBPACK_EXTERNAL_MODULE_os_EOL__);
             while (n > -1) {
                 const line = s.substring(0, n);
                 onLine(line);
                 // the rest of the string ...
-                s = s.substring(n + external_os_namespaceObject.EOL.length);
-                n = s.indexOf(external_os_namespaceObject.EOL);
+                s = s.substring(n + __WEBPACK_EXTERNAL_MODULE_os_EOL__.length);
+                n = s.indexOf(__WEBPACK_EXTERNAL_MODULE_os_EOL__);
             }
             return s;
         }
@@ -58352,7 +58953,7 @@ class ToolRunner extends external_events_.EventEmitter {
                 (this.toolPath.includes('/') ||
                     (toolrunner_IS_WINDOWS && this.toolPath.includes('\\')))) {
                 // prefer options.cwd if it is specified, however options.cwd may also need to be rooted
-                this.toolPath = external_path_namespaceObject.resolve(process.cwd(), this.options.cwd || process.cwd(), this.toolPath);
+                this.toolPath = __WEBPACK_EXTERNAL_MODULE_path_resolve__(process.cwd(), this.options.cwd || process.cwd(), this.toolPath);
             }
             // if the tool is only a file name, then resolve it from the PATH
             // otherwise verify it exists (add extension on Windows if necessary)
@@ -58365,7 +58966,7 @@ class ToolRunner extends external_events_.EventEmitter {
                 }
                 const optionsNonNull = this._cloneExecOptions(this.options);
                 if (!optionsNonNull.silent && optionsNonNull.outStream) {
-                    optionsNonNull.outStream.write(this._getCommandString(optionsNonNull) + external_os_namespaceObject.EOL);
+                    optionsNonNull.outStream.write(this._getCommandString(optionsNonNull) + __WEBPACK_EXTERNAL_MODULE_os_EOL__);
                 }
                 const state = new ExecState(optionsNonNull, this.toolPath);
                 state.on('debug', (message) => {
@@ -58375,7 +58976,7 @@ class ToolRunner extends external_events_.EventEmitter {
                     return reject(new Error(`The cwd: ${this.options.cwd} does not exist!`));
                 }
                 const fileName = this._getSpawnFileName();
-                const cp = external_child_process_namespaceObject.spawn(fileName, this._getSpawnArgs(optionsNonNull), this._getSpawnOptions(this.options, fileName));
+                const cp = __WEBPACK_EXTERNAL_MODULE_child_process_spawn__(fileName, this._getSpawnArgs(optionsNonNull), this._getSpawnOptions(this.options, fileName));
                 let stdbuffer = '';
                 if (cp.stdout) {
                     cp.stdout.on('data', (data) => {
@@ -58510,7 +59111,7 @@ function argStringToArray(argString) {
     }
     return args;
 }
-class ExecState extends external_events_.EventEmitter {
+class ExecState extends __WEBPACK_EXTERNAL_MODULE_events_EventEmitter__ {
     constructor(options, toolPath) {
         super();
         this.processClosed = false; // tracks whether the process has exited and stdio is closed
@@ -58538,7 +59139,7 @@ class ExecState extends external_events_.EventEmitter {
             this._setResult();
         }
         else if (this.processExited) {
-            this.timeout = (0,external_timers_namespaceObject.setTimeout)(ExecState.HandleTimeout, this.delay, this);
+            this.timeout = __WEBPACK_EXTERNAL_MODULE_timers_setTimeout__(ExecState.HandleTimeout, this.delay, this);
         }
     }
     _debug(message) {
@@ -58578,7 +59179,8 @@ class ExecState extends external_events_.EventEmitter {
     }
 }
 //# sourceMappingURL=toolrunner.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/exec/lib/exec.js
+;// ./node_modules/@actions/exec/lib/exec.js
+/* unused harmony import specifier */ var StringDecoder;
 var exec_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -58600,7 +59202,7 @@ var exec_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arg
  * @param     options            optional exec options.  See ExecOptions
  * @returns   Promise<number>    exit code
  */
-function exec_exec(commandLine, args, options) {
+function exec(commandLine, args, options) {
     return exec_awaiter(this, void 0, void 0, function* () {
         const commandArgs = argStringToArray(commandLine);
         if (commandArgs.length === 0) {
@@ -58646,7 +59248,7 @@ function getExecOutput(commandLine, args, options) {
             }
         };
         const listeners = Object.assign(Object.assign({}, options === null || options === void 0 ? void 0 : options.listeners), { stdout: stdOutListener, stderr: stdErrListener });
-        const exitCode = yield exec_exec(commandLine, args, Object.assign(Object.assign({}, options), { listeners }));
+        const exitCode = yield exec(commandLine, args, Object.assign(Object.assign({}, options), { listeners }));
         //flush any remaining characters
         stdout += stdoutDecoder.end();
         stderr += stderrDecoder.end();
@@ -58658,7 +59260,8 @@ function getExecOutput(commandLine, args, options) {
     });
 }
 //# sourceMappingURL=exec.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/platform.js
+;// ./node_modules/@actions/core/lib/platform.js
+/* unused harmony import specifier */ var platform_exec;
 var platform_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -58671,10 +59274,10 @@ var platform_awaiter = (undefined && undefined.__awaiter) || function (thisArg, 
 
 
 const getWindowsInfo = () => platform_awaiter(void 0, void 0, void 0, function* () {
-    const { stdout: version } = yield exec.getExecOutput('powershell -command "(Get-CimInstance -ClassName Win32_OperatingSystem).Version"', undefined, {
+    const { stdout: version } = yield platform_exec.getExecOutput('powershell -command "(Get-CimInstance -ClassName Win32_OperatingSystem).Version"', undefined, {
         silent: true
     });
-    const { stdout: name } = yield exec.getExecOutput('powershell -command "(Get-CimInstance -ClassName Win32_OperatingSystem).Caption"', undefined, {
+    const { stdout: name } = yield platform_exec.getExecOutput('powershell -command "(Get-CimInstance -ClassName Win32_OperatingSystem).Caption"', undefined, {
         silent: true
     });
     return {
@@ -58684,7 +59287,7 @@ const getWindowsInfo = () => platform_awaiter(void 0, void 0, void 0, function* 
 });
 const getMacOsInfo = () => platform_awaiter(void 0, void 0, void 0, function* () {
     var _a, _b, _c, _d;
-    const { stdout } = yield exec.getExecOutput('sw_vers', undefined, {
+    const { stdout } = yield platform_exec.getExecOutput('sw_vers', undefined, {
         silent: true
     });
     const version = (_b = (_a = stdout.match(/ProductVersion:\s*(.+)/)) === null || _a === void 0 ? void 0 : _a[1]) !== null && _b !== void 0 ? _b : '';
@@ -58695,7 +59298,7 @@ const getMacOsInfo = () => platform_awaiter(void 0, void 0, void 0, function* ()
     };
 });
 const getLinuxInfo = () => platform_awaiter(void 0, void 0, void 0, function* () {
-    const { stdout } = yield exec.getExecOutput('lsb_release', ['-i', '-r', '-s'], {
+    const { stdout } = yield platform_exec.getExecOutput('lsb_release', ['-i', '-r', '-s'], {
         silent: true
     });
     const [name, version] = stdout.trim().split('\n');
@@ -58704,11 +59307,11 @@ const getLinuxInfo = () => platform_awaiter(void 0, void 0, void 0, function* ()
         version
     };
 });
-const platform = external_os_namespaceObject.platform();
-const arch = external_os_namespaceObject.arch();
-const isWindows = platform === 'win32';
-const isMacOS = platform === 'darwin';
-const isLinux = platform === 'linux';
+const platform = __WEBPACK_EXTERNAL_MODULE_os_default__.platform();
+const arch = __WEBPACK_EXTERNAL_MODULE_os_default__.arch();
+const isWindows = (/* unused pure expression or super */ null && (platform === 'win32'));
+const isMacOS = (/* unused pure expression or super */ null && (platform === 'darwin'));
+const isLinux = (/* unused pure expression or super */ null && (platform === 'linux'));
 function getDetails() {
     return platform_awaiter(this, void 0, void 0, function* () {
         return Object.assign(Object.assign({}, (yield (isWindows
@@ -58723,7 +59326,15 @@ function getDetails() {
     });
 }
 //# sourceMappingURL=platform.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/core/lib/core.js
+;// ./node_modules/@actions/core/lib/core.js
+/* unused harmony import specifier */ var core_issueCommand;
+/* unused harmony import specifier */ var core_issue;
+/* unused harmony import specifier */ var core_issueFileCommand;
+/* unused harmony import specifier */ var core_prepareKeyValueMessage;
+/* unused harmony import specifier */ var core_toCommandValue;
+/* unused harmony import specifier */ var core_toCommandProperties;
+/* unused harmony import specifier */ var core_path;
+/* unused harmony import specifier */ var core_OidcClient;
 var core_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -58763,13 +59374,13 @@ var ExitCode;
  */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function exportVariable(name, val) {
-    const convertedVal = toCommandValue(val);
+    const convertedVal = core_toCommandValue(val);
     process.env[name] = convertedVal;
     const filePath = process.env['GITHUB_ENV'] || '';
     if (filePath) {
-        return issueFileCommand('ENV', prepareKeyValueMessage(name, val));
+        return core_issueFileCommand('ENV', core_prepareKeyValueMessage(name, val));
     }
-    issueCommand('set-env', { name }, convertedVal);
+    core_issueCommand('set-env', { name }, convertedVal);
 }
 /**
  * Registers a secret which will get masked from logs
@@ -58801,7 +59412,7 @@ function exportVariable(name, val) {
  * ```
  */
 function core_setSecret(secret) {
-    command_issueCommand('add-mask', {}, secret);
+    issueCommand('add-mask', {}, secret);
 }
 /**
  * Prepends inputPath to the PATH (for this action and future actions)
@@ -58810,12 +59421,12 @@ function core_setSecret(secret) {
 function addPath(inputPath) {
     const filePath = process.env['GITHUB_PATH'] || '';
     if (filePath) {
-        issueFileCommand('PATH', inputPath);
+        core_issueFileCommand('PATH', inputPath);
     }
     else {
-        issueCommand('add-path', {}, inputPath);
+        core_issueCommand('add-path', {}, inputPath);
     }
-    process.env['PATH'] = `${inputPath}${path.delimiter}${process.env['PATH']}`;
+    process.env['PATH'] = `${inputPath}${core_path.delimiter}${process.env['PATH']}`;
 }
 /**
  * Gets the value of an input.
@@ -58884,10 +59495,10 @@ function getBooleanInput(name, options) {
 function setOutput(name, value) {
     const filePath = process.env['GITHUB_OUTPUT'] || '';
     if (filePath) {
-        return file_command_issueFileCommand('OUTPUT', file_command_prepareKeyValueMessage(name, value));
+        return issueFileCommand('OUTPUT', prepareKeyValueMessage(name, value));
     }
-    process.stdout.write(external_os_namespaceObject.EOL);
-    command_issueCommand('set-output', { name }, utils_toCommandValue(value));
+    process.stdout.write(__WEBPACK_EXTERNAL_MODULE_os_EOL__);
+    issueCommand('set-output', { name }, toCommandValue(value));
 }
 /**
  * Enables or disables the echoing of commands into stdout for the rest of the step.
@@ -58895,7 +59506,7 @@ function setOutput(name, value) {
  *
  */
 function setCommandEcho(enabled) {
-    issue('echo', enabled ? 'on' : 'off');
+    core_issue('echo', enabled ? 'on' : 'off');
 }
 //-----------------------------------------------------------------------
 // Results
@@ -58923,7 +59534,7 @@ function isDebug() {
  * @param message debug message
  */
 function core_debug(message) {
-    command_issueCommand('debug', {}, message);
+    issueCommand('debug', {}, message);
 }
 /**
  * Adds an error issue
@@ -58931,7 +59542,7 @@ function core_debug(message) {
  * @param properties optional properties to add to the annotation.
  */
 function core_error(message, properties = {}) {
-    command_issueCommand('error', utils_toCommandProperties(properties), message instanceof Error ? message.toString() : message);
+    issueCommand('error', toCommandProperties(properties), message instanceof Error ? message.toString() : message);
 }
 /**
  * Adds a warning issue
@@ -58939,7 +59550,7 @@ function core_error(message, properties = {}) {
  * @param properties optional properties to add to the annotation.
  */
 function warning(message, properties = {}) {
-    command_issueCommand('warning', utils_toCommandProperties(properties), message instanceof Error ? message.toString() : message);
+    issueCommand('warning', toCommandProperties(properties), message instanceof Error ? message.toString() : message);
 }
 /**
  * Adds a notice issue
@@ -58947,14 +59558,14 @@ function warning(message, properties = {}) {
  * @param properties optional properties to add to the annotation.
  */
 function notice(message, properties = {}) {
-    issueCommand('notice', toCommandProperties(properties), message instanceof Error ? message.toString() : message);
+    core_issueCommand('notice', core_toCommandProperties(properties), message instanceof Error ? message.toString() : message);
 }
 /**
  * Writes info to log with console.log.
  * @param message info message
  */
 function core_info(message) {
-    process.stdout.write(message + external_os_namespaceObject.EOL);
+    process.stdout.write(message + __WEBPACK_EXTERNAL_MODULE_os_EOL__);
 }
 /**
  * Begin an output group.
@@ -58964,13 +59575,13 @@ function core_info(message) {
  * @param name The name of the output group
  */
 function startGroup(name) {
-    command_issue('group', name);
+    issue('group', name);
 }
 /**
  * End an output group.
  */
 function endGroup() {
-    command_issue('endgroup');
+    issue('endgroup');
 }
 /**
  * Wrap an asynchronous function call in a group.
@@ -59006,9 +59617,9 @@ function group(name, fn) {
 function saveState(name, value) {
     const filePath = process.env['GITHUB_STATE'] || '';
     if (filePath) {
-        return issueFileCommand('STATE', prepareKeyValueMessage(name, value));
+        return core_issueFileCommand('STATE', core_prepareKeyValueMessage(name, value));
     }
-    issueCommand('save-state', { name }, toCommandValue(value));
+    core_issueCommand('save-state', { name }, core_toCommandValue(value));
 }
 /**
  * Gets the value of an state set by this action's main execution.
@@ -59021,7 +59632,7 @@ function getState(name) {
 }
 function getIDToken(aud) {
     return core_awaiter(this, void 0, void 0, function* () {
-        return yield OidcClient.getIDToken(aud);
+        return yield core_OidcClient.getIDToken(aud);
     });
 }
 /**
@@ -59041,7 +59652,7 @@ function getIDToken(aud) {
  */
 
 //# sourceMappingURL=core.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/github/lib/context.js
+;// ./node_modules/@actions/github/lib/context.js
 
 
 class Context {
@@ -59052,12 +59663,12 @@ class Context {
         var _a, _b, _c;
         this.payload = {};
         if (process.env.GITHUB_EVENT_PATH) {
-            if ((0,external_fs_namespaceObject.existsSync)(process.env.GITHUB_EVENT_PATH)) {
-                this.payload = JSON.parse((0,external_fs_namespaceObject.readFileSync)(process.env.GITHUB_EVENT_PATH, { encoding: 'utf8' }));
+            if (__WEBPACK_EXTERNAL_MODULE_fs_existsSync__(process.env.GITHUB_EVENT_PATH)) {
+                this.payload = JSON.parse(__WEBPACK_EXTERNAL_MODULE_fs_readFileSync__(process.env.GITHUB_EVENT_PATH, { encoding: 'utf8' }));
             }
             else {
                 const path = process.env.GITHUB_EVENT_PATH;
-                process.stdout.write(`GITHUB_EVENT_PATH ${path} does not exist${external_os_namespaceObject.EOL}`);
+                process.stdout.write(`GITHUB_EVENT_PATH ${path} does not exist${__WEBPACK_EXTERNAL_MODULE_os_EOL__}`);
             }
         }
         this.eventName = process.env.GITHUB_EVENT_NAME;
@@ -59096,7 +59707,7 @@ class Context {
 //# sourceMappingURL=context.js.map
 // EXTERNAL MODULE: ./node_modules/@actions/github/node_modules/@actions/http-client/lib/index.js
 var lib = __nccwpck_require__(9659);
-;// CONCATENATED MODULE: ./node_modules/@actions/github/lib/internal/utils.js
+;// ./node_modules/@actions/github/lib/internal/utils.js
 var utils_awaiter = (undefined && undefined.__awaiter) || function (thisArg, _arguments, P, generator) {
     function adopt(value) { return value instanceof P ? value : new P(function (resolve) { resolve(value); }); }
     return new (P || (P = Promise))(function (resolve, reject) {
@@ -59149,7 +59760,7 @@ function getUserAgentWithOrchestrationId(baseUserAgent) {
     return baseUserAgent;
 }
 //# sourceMappingURL=utils.js.map
-;// CONCATENATED MODULE: ./node_modules/universal-user-agent/index.js
+;// ./node_modules/universal-user-agent/index.js
 function getUserAgent() {
   if (typeof navigator === "object" && "userAgent" in navigator) {
     return navigator.userAgent;
@@ -59164,7 +59775,7 @@ function getUserAgent() {
   return "<environment undetectable>";
 }
 
-;// CONCATENATED MODULE: ./node_modules/before-after-hook/lib/register.js
+;// ./node_modules/before-after-hook/lib/register.js
 // @ts-check
 
 function register(state, name, method, options) {
@@ -59193,7 +59804,7 @@ function register(state, name, method, options) {
   });
 }
 
-;// CONCATENATED MODULE: ./node_modules/before-after-hook/lib/add.js
+;// ./node_modules/before-after-hook/lib/add.js
 // @ts-check
 
 function addHook(state, kind, name, hook) {
@@ -59241,7 +59852,7 @@ function addHook(state, kind, name, hook) {
   });
 }
 
-;// CONCATENATED MODULE: ./node_modules/before-after-hook/lib/remove.js
+;// ./node_modules/before-after-hook/lib/remove.js
 // @ts-check
 
 function removeHook(state, name, method) {
@@ -59262,7 +59873,7 @@ function removeHook(state, name, method) {
   state.registry[name].splice(index, 1);
 }
 
-;// CONCATENATED MODULE: ./node_modules/before-after-hook/index.js
+;// ./node_modules/before-after-hook/index.js
 // @ts-check
 
 
@@ -59309,7 +59920,7 @@ function Collection() {
 
 /* harmony default export */ const before_after_hook = ({ Singular, Collection });
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/endpoint/dist-bundle/index.js
+;// ./node_modules/@octokit/endpoint/dist-bundle/index.js
 // pkg/dist-src/defaults.js
 
 
@@ -59657,7 +60268,7 @@ var endpoint = withDefaults(null, DEFAULTS);
 
 // EXTERNAL MODULE: ./node_modules/content-type/dist/index.js
 var dist = __nccwpck_require__(4649);
-;// CONCATENATED MODULE: ./node_modules/json-with-bigint/json-with-bigint.js
+;// ./node_modules/json-with-bigint/json-with-bigint.js
 const intRegex = /^-?\d+$/;
 const noiseValue = /^-?\d+n+$/; // Noise - strings that match the custom format before being converted to it
 const originalStringify = JSON.stringify;
@@ -60258,7 +60869,7 @@ const JSONParse = (text, reviver) => {
 
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/request-error/dist-src/index.js
+;// ./node_modules/@octokit/request-error/dist-src/index.js
 class RequestError extends Error {
   name;
   /**
@@ -60299,7 +60910,7 @@ class RequestError extends Error {
 }
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/request/dist-bundle/index.js
+;// ./node_modules/@octokit/request/dist-bundle/index.js
 // pkg/dist-src/index.js
 
 
@@ -60506,7 +61117,7 @@ var request = dist_bundle_withDefaults(endpoint, defaults_default);
 /* v8 ignore next -- @preserve */
 /* v8 ignore else -- @preserve */
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/graphql/dist-bundle/index.js
+;// ./node_modules/@octokit/graphql/dist-bundle/index.js
 // pkg/dist-src/index.js
 
 
@@ -60637,7 +61248,7 @@ function withCustomRequest(customRequest) {
 
 /* v8 ignore if -- @preserve */
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/auth-token/dist-bundle/index.js
+;// ./node_modules/@octokit/auth-token/dist-bundle/index.js
 // pkg/dist-src/is-jwt.js
 var b64url = "(?:[a-zA-Z0-9_-]+)";
 var sep = "\\.";
@@ -60692,11 +61303,11 @@ var createTokenAuth = function createTokenAuth2(token) {
 };
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/core/dist-src/version.js
+;// ./node_modules/@octokit/core/dist-src/version.js
 const version_VERSION = "7.0.7";
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/core/dist-src/index.js
+;// ./node_modules/@octokit/core/dist-src/index.js
 
 
 
@@ -60837,12 +61448,12 @@ class Octokit {
 }
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/version.js
+;// ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/version.js
 const dist_src_version_VERSION = "17.0.0";
 
 //# sourceMappingURL=version.js.map
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/generated/endpoints.js
+;// ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/generated/endpoints.js
 const Endpoints = {
   actions: {
     addCustomLabelsToSelfHostedRunnerForOrg: [
@@ -63136,7 +63747,7 @@ var endpoints_default = Endpoints;
 
 //# sourceMappingURL=endpoints.js.map
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/endpoints-to-methods.js
+;// ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/endpoints-to-methods.js
 
 const endpointMethodsMap = /* @__PURE__ */ new Map();
 for (const [scope, endpoints] of Object.entries(endpoints_default)) {
@@ -63262,7 +63873,7 @@ function decorate(octokit, scope, methodName, defaults, decorations) {
 
 //# sourceMappingURL=endpoints-to-methods.js.map
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/index.js
+;// ./node_modules/@octokit/plugin-rest-endpoint-methods/dist-src/index.js
 
 
 function restEndpointMethods(octokit) {
@@ -63283,7 +63894,7 @@ legacyRestEndpointMethods.VERSION = dist_src_version_VERSION;
 
 //# sourceMappingURL=index.js.map
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-paginate-rest/dist-bundle/index.js
+;// ./node_modules/@octokit/plugin-paginate-rest/dist-bundle/index.js
 // pkg/dist-src/version.js
 var plugin_paginate_rest_dist_bundle_VERSION = "0.0.0-development";
 
@@ -63695,7 +64306,8 @@ function paginateRest(octokit) {
 paginateRest.VERSION = plugin_paginate_rest_dist_bundle_VERSION;
 
 
-;// CONCATENATED MODULE: ./node_modules/@actions/github/lib/utils.js
+;// ./node_modules/@actions/github/lib/utils.js
+/* unused harmony import specifier */ var Utils;
 
 
 // octokit + plugins
@@ -63711,7 +64323,7 @@ const defaults = {
         fetch: getProxyFetch(baseUrl)
     }
 };
-const utils_GitHub = Octokit.plugin(restEndpointMethods, paginateRest).defaults(defaults);
+const GitHub = Octokit.plugin(restEndpointMethods, paginateRest).defaults(defaults);
 
 /**
  * Convience function to correctly format Octokit Options to pass into the constructor.
@@ -63719,7 +64331,7 @@ const utils_GitHub = Octokit.plugin(restEndpointMethods, paginateRest).defaults(
  * @param     token    the repo PAT or GITHUB_TOKEN
  * @param     options  other options to set
  */
-function utils_getOctokitOptions(token, options) {
+function getOctokitOptions(token, options) {
     const opts = Object.assign({}, options || {}); // Shallow clone - don't mutate the object provided by the caller
     // Auth
     const auth = Utils.getAuthString(token, opts);
@@ -63734,7 +64346,9 @@ function utils_getOctokitOptions(token, options) {
     return opts;
 }
 //# sourceMappingURL=utils.js.map
-;// CONCATENATED MODULE: ./node_modules/@actions/github/lib/github.js
+;// ./node_modules/@actions/github/lib/github.js
+/* unused harmony import specifier */ var github_GitHub;
+/* unused harmony import specifier */ var github_getOctokitOptions;
 
 
 const github_context = new Context();
@@ -63745,11 +64359,11 @@ const github_context = new Context();
  * @param     options  other options to set
  */
 function getOctokit(token, options, ...additionalPlugins) {
-    const GitHubWithPlugins = GitHub.plugin(...additionalPlugins);
-    return new GitHubWithPlugins(getOctokitOptions(token, options));
+    const GitHubWithPlugins = github_GitHub.plugin(...additionalPlugins);
+    return new GitHubWithPlugins(github_getOctokitOptions(token, options));
 }
 //# sourceMappingURL=github.js.map
-;// CONCATENATED MODULE: ./lib/configuration.js
+;// ./lib/configuration.js
 class PlaceholderGroup extends (/* unused pure expression or super */ null && (Map)) {
 }
 const DefaultConfiguration = {
@@ -63830,9 +64444,9 @@ const DefaultCommitConfiguration = {
 
 // EXTERNAL MODULE: ./node_modules/moment/moment.js
 var moment = __nccwpck_require__(3350);
-;// CONCATENATED MODULE: external "process"
-const external_process_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("process");
-;// CONCATENATED MODULE: ./lib/utils.js
+;// external "process"
+
+;// ./lib/utils.js
 
 
 
@@ -63847,10 +64461,10 @@ function retrieveRepositoryPath(providedPath) {
     if (!githubWorkspacePath) {
         throw new Error('GITHUB_WORKSPACE not defined');
     }
-    githubWorkspacePath = external_path_namespaceObject.resolve(githubWorkspacePath);
+    githubWorkspacePath = __WEBPACK_EXTERNAL_MODULE_path_resolve__(githubWorkspacePath);
     core_debug(`GITHUB_WORKSPACE = '${githubWorkspacePath}'`);
     let repositoryPath = providedPath || '.';
-    repositoryPath = external_path_namespaceObject.resolve(githubWorkspacePath, repositoryPath);
+    repositoryPath = __WEBPACK_EXTERNAL_MODULE_path_resolve__(githubWorkspacePath, repositoryPath);
     core_debug(`repositoryPath = '${repositoryPath}'`);
     return repositoryPath;
 }
@@ -63862,15 +64476,15 @@ function writeCacheData(data, cacheOutput) {
         cacheFile = cacheOutput;
     }
     else {
-        if (external_process_namespaceObject.env.RUNNER_TEMP && !external_fs_namespaceObject.existsSync(external_process_namespaceObject.env.RUNNER_TEMP)) {
-            external_fs_namespaceObject.mkdirSync(external_process_namespaceObject.env.RUNNER_TEMP);
+        if (__WEBPACK_EXTERNAL_MODULE_process_env__.RUNNER_TEMP && !__WEBPACK_EXTERNAL_MODULE_fs_existsSync__(__WEBPACK_EXTERNAL_MODULE_process_env__.RUNNER_TEMP)) {
+            __WEBPACK_EXTERNAL_MODULE_fs_mkdirSync__(__WEBPACK_EXTERNAL_MODULE_process_env__.RUNNER_TEMP);
         }
-        cacheFile = `${external_process_namespaceObject.env.RUNNER_TEMP}/rcba-cache.json`;
+        cacheFile = `${__WEBPACK_EXTERNAL_MODULE_process_env__.RUNNER_TEMP}/rcba-cache.json`;
         core_debug(`Defined cacheFile as ${cacheFile}`);
     }
     try {
         // use replacer to not cache the repositoryUtils (as that would contain token information)
-        external_fs_namespaceObject.writeFileSync(cacheFile, JSON.stringify(data, replacer));
+        __WEBPACK_EXTERNAL_MODULE_fs_writeFileSync__(cacheFile, JSON.stringify(data, replacer));
         setOutput(`cache`, cacheFile);
     }
     catch (error) {
@@ -63903,11 +64517,11 @@ function checkExportedData(exportCache, cacheInput) {
             cache = JSON.parse(cacheInput);
         }
         else {
-            if (!external_fs_namespaceObject.existsSync(cacheInput)) {
+            if (!__WEBPACK_EXTERNAL_MODULE_fs_existsSync__(cacheInput)) {
                 throw new Error(`💥 The provided cache file does not exist`);
             }
             else {
-                cache = JSON.parse(external_fs_namespaceObject.readFileSync(cacheInput, 'utf8'));
+                cache = JSON.parse(__WEBPACK_EXTERNAL_MODULE_fs_readFileSync__(cacheInput, 'utf8'));
             }
         }
         const diffInfo = cache.diffInfo;
@@ -63971,7 +64585,7 @@ function resolveMode(mode, commitMode) {
  */
 function resolveConfiguration(githubWorkspacePath, configurationFile) {
     if (configurationFile) {
-        const configurationPath = external_path_namespaceObject.resolve(githubWorkspacePath, configurationFile);
+        const configurationPath = __WEBPACK_EXTERNAL_MODULE_path_resolve__(githubWorkspacePath, configurationFile);
         core_debug(`configurationPath = '${configurationPath}'`);
         const providedConfiguration = readConfiguration(configurationPath);
         if (providedConfiguration) {
@@ -63996,7 +64610,7 @@ function resolveConfiguration(githubWorkspacePath, configurationFile) {
  */
 function readConfiguration(filename) {
     try {
-        const rawdata = external_fs_namespaceObject.readFileSync(filename, 'utf8');
+        const rawdata = __WEBPACK_EXTERNAL_MODULE_fs_readFileSync__(filename, 'utf8');
         if (rawdata) {
             return parseConfiguration(rawdata);
         }
@@ -64059,6 +64673,7 @@ function mergeConfiguration(jc, fc, mode) {
         ignore_labels: jc?.ignore_labels || fc?.ignore_labels || def.ignore_labels,
         label_extractor: jc?.label_extractor || fc?.label_extractor || def.label_extractor,
         duplicate_filter: jc?.duplicate_filter || fc?.duplicate_filter || def.duplicate_filter,
+        reference: jc?.reference || fc?.reference || def.reference,
         transformers: jc?.transformers || fc?.transformers || def.transformers,
         tag_resolver: jc?.tag_resolver || fc?.tag_resolver || def.tag_resolver,
         base_branches: jc?.base_branches || fc?.base_branches || def.base_branches,
@@ -64071,10 +64686,10 @@ function mergeConfiguration(jc, fc, mode) {
  */
 function writeOutput(githubWorkspacePath, outputFile, changelog) {
     if (outputFile && changelog) {
-        const outputPath = external_path_namespaceObject.resolve(githubWorkspacePath, outputFile);
+        const outputPath = __WEBPACK_EXTERNAL_MODULE_path_resolve__(githubWorkspacePath, outputFile);
         core_debug(`outputPath = '${outputPath}'`);
         try {
-            external_fs_namespaceObject.writeFileSync(outputPath, changelog);
+            __WEBPACK_EXTERNAL_MODULE_fs_writeFileSync__(outputPath, changelog);
         }
         catch (error /* eslint-disable-line @typescript-eslint/no-explicit-any */) {
             warning(`⚠️ Could not write the file to disk - ${error.message}`);
@@ -64127,7 +64742,7 @@ function mergeMaps(map1, map2) {
     return new Map([...map1, ...map2]);
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/utils.js
+;// ./lib/pr-collector/utils.js
 
 
 /**
@@ -64152,7 +64767,7 @@ function directoryExistsSync(inputPath, required) {
     }
     let stats;
     try {
-        stats = external_fs_namespaceObject.statSync(inputPath);
+        stats = __WEBPACK_EXTERNAL_MODULE_fs_statSync__(inputPath);
     }
     catch (error /* eslint-disable-line @typescript-eslint/no-explicit-any */) {
         if (error.code === 'ENOENT') {
@@ -64172,7 +64787,7 @@ function directoryExistsSync(inputPath, required) {
     throw new Error(`Directory '${inputPath}' does not exist`);
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/commits.js
+;// ./lib/pr-collector/commits.js
 
 
 const DefaultDiffInfo = {
@@ -64252,7 +64867,7 @@ function convertCommitsToPrs(options, diffInfo) {
         return {
             number: 0,
             title: commit.summary,
-            htmlURL: '',
+            htmlURL: commit.htmlURL,
             baseBranch: '',
             createdAt: commit.commitDate,
             mergedAt: commit.commitDate,
@@ -64294,7 +64909,7 @@ function filterCommits(commits, excludeMergeBranches) {
     return filteredCommits;
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/pullRequests.js
+;// ./lib/pr-collector/pullRequests.js
 
 
 
@@ -64344,8 +64959,39 @@ class PullRequests {
     async getReviews(owner, repo, pr) {
         await this.repositoryUtils.getReviews(owner, repo, pr);
     }
+    /**
+     * Marks the merged PRs whose author had no PR merged into the repository before this release.
+     */
+    async markNewContributors(owner, repo, pullRequests) {
+        // collect the earliest merge date in this release per author
+        const firstMerges = new Map();
+        for (const pr of pullRequests) {
+            if (pr.status !== 'merged' || !pr.author || !pr.mergedAt)
+                continue;
+            const firstMerge = firstMerges.get(pr.author);
+            if (firstMerge === undefined || pr.mergedAt.isBefore(firstMerge)) {
+                firstMerges.set(pr.author, pr.mergedAt);
+            }
+        }
+        if (firstMerges.size === 0) {
+            return;
+        }
+        let newContributors;
+        try {
+            newContributors = await this.repositoryUtils.getNewContributors(owner, repo, firstMerges);
+        }
+        catch (error) {
+            warning(`⚠️ Failed to identify new contributors for ${owner}/${repo}: ${error}`);
+            return;
+        }
+        for (const pr of pullRequests) {
+            if (firstMerges.has(pr.author)) {
+                pr.newContributor = newContributors.has(pr.author);
+            }
+        }
+    }
     async getMergedPullRequests(options) {
-        const { owner, repo, includeOpen, fetchReviewers, fetchReviews, configuration } = options;
+        const { owner, repo, includeOpen, fetchReviewers, fetchReviews, fetchNewContributors, configuration } = options;
         const diffInfo = await this.commits.getCommitHistory(options);
         const commits = diffInfo.commitInfo;
         if (commits.length === 0) {
@@ -64434,8 +65080,8 @@ class PullRequests {
                 const reviews = pr.reviews;
                 if (reviews && (reviews?.length || 0) > 0) {
                     core_info(`ℹ️ Retrieved ${reviews.length || 0} review(s) for PR ${owner}/${repo}/#${pr.number}`);
-                    // backwards compatibility
-                    pr.approvedReviewers = reviews.filter(r => r.state === 'APPROVED').map(r => r.author);
+                    // backwards compatibility, a reviewer can approve the same PR more than once
+                    pr.approvedReviewers = Array.from(new Set(reviews.filter(r => r.state === 'APPROVED').map(r => r.author)));
                 }
                 else {
                     core_debug(`No reviewer(s) for PR ${owner}/${repo}/#${pr.number}`);
@@ -64444,6 +65090,14 @@ class PullRequests {
         }
         else {
             core_debug(`ℹ️ Fetching reviews (or reviewers) was disabled`);
+        }
+        // identify new contributors only if enabled (requires additional API requests)
+        if (fetchNewContributors) {
+            core_info(`ℹ️ Fetching new contributors was enabled`);
+            await this.markNewContributors(owner, repo, finalPrs);
+        }
+        else {
+            core_debug(`ℹ️ Fetching new contributors was disabled`);
         }
         return [diffInfo, finalPrs];
     }
@@ -64516,7 +65170,7 @@ function retrieveProperty(pr, property, useCase) {
     return value;
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/regexUtils.js
+;// ./lib/pr-collector/regexUtils.js
 
 function validateRegex(regex) {
     if (regex === undefined) {
@@ -64639,13 +65293,13 @@ function transformRegexr(regex, source, target) {
     return result;
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/types.js
+;// ./lib/pr-collector/types.js
 class GroupedTemplateContext extends Map {
 }
 class TemplateContext extends Map {
 }
 
-;// CONCATENATED MODULE: ./lib/regexUtils.js
+;// ./lib/regexUtils.js
 
 
 
@@ -64684,7 +65338,7 @@ function matches(pr, extractor, extractor_usecase) {
     return false;
 }
 
-;// CONCATENATED MODULE: ./lib/transform.js
+;// ./lib/transform.js
 
 
 
@@ -64830,21 +65484,26 @@ function buildChangelog(diffInfo, origPrs, options) {
     setOutput('categorized', JSON.stringify(transformedCategorized));
     // construct final changelog
     const changelogStrings = buildChangelogStrings(categories, prStrings);
-    core_info(`✒️ Wrote ${changelogStrings.categorized.length} categorized pull requests down`);
-    core_info(`✒️ Wrote ${changelogStrings.uncategorized.length} non categorized pull requests down`);
-    core_info(`✒️ Wrote ${changelogStrings.open.length} open pull requests down`);
-    core_info(`✒️ Wrote ${changelogStrings.ignored.length} ignored pull requests down`);
-    setOutput('categorized_prs', changelogStrings.categorized.length);
-    setOutput('uncategorized_prs', changelogStrings.uncategorized.length);
-    setOutput('open_prs', changelogStrings.open.length);
-    setOutput('ignored_prs', changelogStrings.ignored.length);
+    // count the PRs, not the characters of the strings they were rendered into
+    const { categorizedList, uncategorizedList, openList, ignoredList } = prStrings;
+    core_info(`✒️ Wrote ${categorizedList.length} categorized pull requests down`);
+    core_info(`✒️ Wrote ${uncategorizedList.length} non categorized pull requests down`);
+    core_info(`✒️ Wrote ${openList.length} open pull requests down`);
+    core_info(`✒️ Wrote ${ignoredList.length} ignored pull requests down`);
+    setOutput('categorized_prs', categorizedList.length);
+    setOutput('uncategorized_prs', uncategorizedList.length);
+    setOutput('open_prs', openList.length);
+    setOutput('ignored_prs', ignoredList.length);
     // collect all contributors
     const contributorsSet = new Set(prs.map(pr => `@${pr.author}`));
     const contributorsArray = Array.from(contributorsSet);
     const contributorsString = contributorsArray.join(', ');
     const externalContributorString = contributorsArray.filter(value => value !== `@${options.owner}`).join(', ');
     setOutput('contributors', contributorsArray.join(','));
-    const releaseNotesTemplateContext = buildReleaseNotesTemplateContext(changelogStrings, contributorsString, externalContributorString, prStrings, diffInfo, options);
+    // collect contributors whose first PR was merged in this release (requires `fetchNewContributors`)
+    const newContributorsArray = Array.from(new Set(prs.filter(pr => pr.newContributor).map(pr => `@${pr.author}`)));
+    setOutput('new_contributors', newContributorsArray.join(','));
+    const releaseNotesTemplateContext = buildReleaseNotesTemplateContext(changelogStrings, contributorsString, externalContributorString, newContributorsArray.join(', '), prStrings, diffInfo, options);
     let renderedReleaseNotesTemplate = renderTemplateAndFillPlaceholderContext(config.template, releaseNotesTemplateContext, groupedPlaceholders, customPlaceholdersTemplateContext, config);
     renderedReleaseNotesTemplate = renderTemplateWithContext(renderedReleaseNotesTemplate, customPlaceholdersTemplateContext, config);
     renderedReleaseNotesTemplate = cleanupPrPlaceholders(renderedReleaseNotesTemplate, groupedPlaceholders);
@@ -64860,6 +65519,8 @@ function buildInfoMapAndFillPlaceholderContext(prData, template, groupedPlacehol
         let renderedTemplate = template;
         renderedTemplate = renderTemplateAndFillPlaceholderContext(renderedTemplate, prArrayTemplateContext, groupedPlaceholders, customPlaceholdersTemplateContext, config);
         renderedTemplate = renderTemplateAndFillPlaceholderContext(renderedTemplate, prTemplateContext, groupedPlaceholders, customPlaceholdersTemplateContext, config);
+        // remove the array placeholders this PR has no values for, so they don't end up in the changelog or the `categorized` output
+        renderedTemplate = cleanupPlaceholders(renderedTemplate);
         infoMap.set(pr, renderedTemplate);
     }
     return infoMap;
@@ -64870,7 +65531,7 @@ function buildPrStringsAndFillCategoryEntries(prInfoMap, ignoredLabels, categori
     const openPrs = [];
     const uncategorizedPrs = [];
     // bring elements in order
-    prLoop: for (const [pr, body] of prInfoMap) {
+    for (const [pr, body] of prInfoMap) {
         if (haveCommonElementsArr(ignoredLabels.map(lbl => lbl.toLocaleLowerCase('en')), pr.labels)) {
             ignoredPrs.push(body);
             continue;
@@ -64882,10 +65543,10 @@ function buildPrStringsAndFillCategoryEntries(prInfoMap, ignoredLabels, categori
         const filteredCategories = filterCategoriesByPrType(categories, pr);
         for (const category of filteredCategories) {
             const [matched, consumed] = recursiveCategorizePr(category, pr, body);
-            if (consumed) {
-                continue prLoop;
-            }
             matchedOnce = matchedOnce || matched;
+            if (consumed) {
+                break; // consumed PRs won't show up in any category after
+            }
         }
         if (!matchedOnce) {
             // we allow to have pull requests included in an "uncategorized" category
@@ -64970,7 +65631,7 @@ function buildChangelogStrings(categories, prStrings) {
         ignored: changelogIgnored
     };
 }
-function buildReleaseNotesTemplateContext(changelogStrings, contributorsString, externalContributorString, prStrings, diffInfo, options) {
+function buildReleaseNotesTemplateContext(changelogStrings, contributorsString, externalContributorString, newContributorsString, prStrings, diffInfo, options) {
     const { categorized: changelogCategorized, uncategorized: changelogUncategorized, open: changelogOpen, ignored: changelogIgnored } = changelogStrings;
     const { categorizedList, uncategorizedList, openList, ignoredList } = prStrings;
     let releaseNotesTemplateContext = new TemplateContext();
@@ -64981,6 +65642,7 @@ function buildReleaseNotesTemplateContext(changelogStrings, contributorsString, 
     // fill special collected contributors
     releaseNotesTemplateContext.set('CONTRIBUTORS', contributorsString);
     releaseNotesTemplateContext.set('EXTERNAL_CONTRIBUTORS', externalContributorString);
+    releaseNotesTemplateContext.set('NEW_CONTRIBUTORS', newContributorsString);
     // fill other placeholders
     releaseNotesTemplateContext.set('CATEGORIZED_COUNT', categorizedList.length.toString());
     releaseNotesTemplateContext.set('UNCATEGORIZED_COUNT', uncategorizedList.length.toString());
@@ -65009,10 +65671,13 @@ function recursiveCategorizePr(category, pr, body) {
     const matchesParent = categorizePr(category, pr);
     // only do children if parent also matches
     if (category.categories && matchesParent) {
-        for (const childCategory of category.categories) {
+        for (const childCategory of filterCategoriesByPrType(category.categories, pr)) {
             const [childMatched, childConsumed] = recursiveCategorizePr(childCategory, pr, body);
             matched = matched || childMatched; // at least one time it matched
-            consumed = childConsumed;
+            if (childConsumed) {
+                consumed = true; // a consuming child keeps the PR out of all following categories
+                break;
+            }
         }
     }
     // if consumed we don't handle it anymore, as it was matched in a child, don't handle anymore
@@ -65251,10 +65916,14 @@ function cleanupPrPlaceholders(template, placeholders) {
     }
     return transformed;
 }
+/**
+ * Removes the array placeholders which were not filled, as they are only provided if the PR has values for them.
+ * Covers placeholders with and without a property, e.g. `#{{ASSIGNEES[*]}}`, `#{{APPROVERS[0]}}` or `#{{REVIEWS[*].author}}`.
+ */
 function cleanupPlaceholders(template) {
     let transformed = template;
     for (const phs of ['REVIEWS', 'REFERENCED', 'ASSIGNEES', 'REVIEWERS', 'APPROVERS']) {
-        transformed = transformed.replaceAll(new RegExp(`#\\{\\{${phs}\\[.+?\\]\\..*?\\}\\}`, 'gu'), '');
+        transformed = transformed.replaceAll(new RegExp(`#\\{\\{${phs}\\[[^\\]}]+\\](?:\\.[^}]*)?\\}\\}`, 'gu'), '');
     }
     return transformed;
 }
@@ -65377,7 +66046,7 @@ function filterCategoriesByPrType(categories, prInfo) {
 
 // EXTERNAL MODULE: ./node_modules/semver/index.js
 var semver = __nccwpck_require__(2088);
-;// CONCATENATED MODULE: ./lib/pr-collector/gitHelper.js
+;// ./lib/pr-collector/gitHelper.js
 
 
 
@@ -65486,7 +66155,7 @@ class GitCommandManager {
                 }
             }
         };
-        result.exitCode = await exec_exec(`"${this.gitPath}"`, args, options);
+        result.exitCode = await exec(`"${this.gitPath}"`, args, options);
         result.stdout = stdout.join('');
         return result;
     }
@@ -65500,7 +66169,7 @@ class GitOutput {
     exitCode = 0;
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/tags.js
+;// ./lib/pr-collector/tags.js
 
 
 
@@ -65766,7 +66435,7 @@ function stringTags(tags) {
     });
 }
 
-;// CONCATENATED MODULE: ./lib/pr-collector/prCollector.js
+;// ./lib/pr-collector/prCollector.js
 
 
 
@@ -65790,7 +66459,8 @@ class PullRequestCollector {
     mode;
     configuration;
     includeOnlyPaths;
-    constructor(baseUrl, repositoryUtils, repositoryPath, owner, repo, fromTag, toTag, includeOpen = false, failOnError, ignorePreReleases, fetchViaCommits = false, fetchReviewers = false, fetchReleaseInformation = false, fetchReviews = false, mode = 'PR', configuration, includeOnlyPaths = null) {
+    fetchNewContributors;
+    constructor(baseUrl, repositoryUtils, repositoryPath, owner, repo, fromTag, toTag, includeOpen = false, failOnError, ignorePreReleases, fetchViaCommits = false, fetchReviewers = false, fetchReleaseInformation = false, fetchReviews = false, mode = 'PR', configuration, includeOnlyPaths = null, fetchNewContributors = false) {
         this.baseUrl = baseUrl;
         this.repositoryUtils = repositoryUtils;
         this.repositoryPath = repositoryPath;
@@ -65808,6 +66478,7 @@ class PullRequestCollector {
         this.mode = mode;
         this.configuration = configuration;
         this.includeOnlyPaths = includeOnlyPaths;
+        this.fetchNewContributors = fetchNewContributors;
     }
     async build() {
         // check proxy setup for GHES environments
@@ -65850,6 +66521,7 @@ class PullRequestCollector {
             fetchReviewers: this.fetchReviewers,
             fetchReleaseInformation: this.fetchReleaseInformation,
             fetchReviews: this.fetchReviews,
+            fetchNewContributors: this.fetchNewContributors,
             mode: this.mode,
             configuration: this.configuration,
             includeOnlyPaths: this.includeOnlyPaths
@@ -65863,6 +66535,9 @@ async function pullData(repositoryUtils, options) {
     startGroup(`🚀 Load data`);
     if (options.mode === 'COMMIT') {
         core_info(`🚀 Load commit history (⚠️ Executing experimental commit mode)`);
+        if (options.fetchNewContributors) {
+            core_info(`⚠️ Fetching new contributors is not supported in commit mode`);
+        }
         const [info, prs] = await commitsApi.generateCommitPRs(options);
         mergedPullRequests = mergedPullRequests.concat(prs);
         diffInfo = info;
@@ -65889,7 +66564,7 @@ async function pullData(repositoryUtils, options) {
     };
 }
 
-;// CONCATENATED MODULE: ./lib/releaseNotesBuilder.js
+;// ./lib/releaseNotesBuilder.js
 
 
 
@@ -65916,7 +66591,8 @@ class ReleaseNotesBuilder {
     cache;
     configuration;
     includeOnlyPaths;
-    constructor(baseUrl, repositoryUtils, repositoryPath, owner, repo, fromTag, toTag, includeOpen = false, failOnError, ignorePreReleases, fetchViaCommits = false, fetchReviewers = false, fetchReleaseInformation = false, fetchReviews = false, mode = 'PR', exportCache = false, exportOnly = false, cache = null, configuration, includeOnlyPaths = null) {
+    fetchNewContributors;
+    constructor(baseUrl, repositoryUtils, repositoryPath, owner, repo, fromTag, toTag, includeOpen = false, failOnError, ignorePreReleases, fetchViaCommits = false, fetchReviewers = false, fetchReleaseInformation = false, fetchReviews = false, mode = 'PR', exportCache = false, exportOnly = false, cache = null, configuration, includeOnlyPaths = null, fetchNewContributors = false) {
         this.baseUrl = baseUrl;
         this.repositoryUtils = repositoryUtils;
         this.repositoryPath = repositoryPath;
@@ -65937,6 +66613,7 @@ class ReleaseNotesBuilder {
         this.cache = cache;
         this.configuration = configuration;
         this.includeOnlyPaths = includeOnlyPaths;
+        this.fetchNewContributors = fetchNewContributors;
     }
     async build() {
         let releaseNotesData;
@@ -65946,6 +66623,9 @@ class ReleaseNotesBuilder {
         catch (error) {
             failOrError(`${error}`, this.failOnError);
             return null;
+        }
+        if (releaseNotesData != null && this.fetchNewContributors) {
+            warning(`⚠️ Using imported cache data, 'fetchNewContributors' is not evaluated. Enable it when exporting the cache.`);
         }
         if (releaseNotesData == null) {
             if (!this.owner) {
@@ -65963,7 +66643,7 @@ class ReleaseNotesBuilder {
                 core_debug(`Resolved 'repo' as ${this.repo}`);
             }
             endGroup();
-            const prData = await new PullRequestCollector(this.baseUrl, this.repositoryUtils, this.repositoryPath, this.owner, this.repo, this.fromTag, this.toTag, this.includeOpen, this.failOnError, this.ignorePreReleases, this.fetchViaCommits, this.fetchReviewers, this.fetchReleaseInformation, this.fetchReviews, this.mode, this.configuration, this.includeOnlyPaths).build();
+            const prData = await new PullRequestCollector(this.baseUrl, this.repositoryUtils, this.repositoryPath, this.owner, this.repo, this.fromTag, this.toTag, this.includeOpen, this.failOnError, this.ignorePreReleases, this.fetchViaCommits, this.fetchReviewers, this.fetchReleaseInformation, this.fetchReviews, this.mode, this.configuration, this.includeOnlyPaths, this.fetchNewContributors).build();
             if (prData == null) {
                 return null;
             }
@@ -65977,6 +66657,7 @@ class ReleaseNotesBuilder {
                 fetchReviewers: this.fetchReviewers,
                 fetchReleaseInformation: this.fetchReleaseInformation,
                 fetchReviews: this.fetchReviews,
+                fetchNewContributors: this.fetchNewContributors,
                 mode: this.mode,
                 configuration: this.configuration,
                 repositoryUtils: this.repositoryUtils
@@ -66025,6 +66706,7 @@ class ReleaseNotesBuilder {
                 fetchReviewers: this.fetchReviewers || orgOptions.fetchReviewers,
                 fetchReleaseInformation: this.fetchReleaseInformation || orgOptions.fetchReleaseInformation,
                 fetchReviews: this.fetchReviews || orgOptions.fetchReviews,
+                fetchNewContributors: this.fetchNewContributors || orgOptions.fetchNewContributors,
                 mode: this.mode || orgOptions.mode,
                 configuration: this.configuration || orgOptions.configuration,
                 repositoryUtils: this.repositoryUtils || orgOptions.repositoryUtils
@@ -66052,7 +66734,7 @@ class ReleaseNotesBuilder {
     }
 }
 
-;// CONCATENATED MODULE: ./lib/repositories/BaseRepository.js
+;// ./lib/repositories/BaseRepository.js
 
 
 
@@ -66062,10 +66744,13 @@ class BaseRepository {
     repositoryPath;
     proxy;
     noProxyArray;
-    constructor(token, url, repositoryPath) {
+    // Optional explicit web url of the instance, takes precedence over the url derived from `url`
+    homeUrlOverride;
+    constructor(token, url, repositoryPath, homeUrl) {
         this.token = token;
         this.url = url;
         this.repositoryPath = repositoryPath;
+        this.homeUrlOverride = homeUrl?.trim().replace(/\/+$/, '') || undefined;
         this.proxy = process.env.https_proxy || process.env.HTTPS_PROXY;
         const noProxy = process.env.no_proxy || process.env.NO_PROXY;
         this.noProxyArray = [];
@@ -66089,11 +66774,11 @@ class BaseRepository {
     }
 }
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-request-log/dist-src/version.js
+;// ./node_modules/@octokit/plugin-request-log/dist-src/version.js
 const plugin_request_log_dist_src_version_VERSION = "6.0.0";
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/plugin-request-log/dist-src/index.js
+;// ./node_modules/@octokit/plugin-request-log/dist-src/index.js
 
 function requestLog(octokit) {
   octokit.hook.wrap("request", (request, options) => {
@@ -66119,11 +66804,11 @@ function requestLog(octokit) {
 requestLog.VERSION = plugin_request_log_dist_src_version_VERSION;
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/rest/dist-src/version.js
+;// ./node_modules/@octokit/rest/dist-src/version.js
 const rest_dist_src_version_VERSION = "22.0.1";
 
 
-;// CONCATENATED MODULE: ./node_modules/@octokit/rest/dist-src/index.js
+;// ./node_modules/@octokit/rest/dist-src/index.js
 
 
 
@@ -66136,13 +66821,15 @@ const dist_src_Octokit = Octokit.plugin(requestLog, legacyRestEndpointMethods, p
 );
 
 
-// EXTERNAL MODULE: external "net"
-var external_net_ = __nccwpck_require__(9278);
-// EXTERNAL MODULE: external "tls"
-var external_tls_ = __nccwpck_require__(4756);
+;// external "net"
+
+;// external "tls"
+
 // EXTERNAL MODULE: ./node_modules/debug/src/index.js
 var src = __nccwpck_require__(2830);
-;// CONCATENATED MODULE: ./node_modules/agent-base/dist/helpers.js
+;// ./node_modules/agent-base/dist/helpers.js
+/* unused harmony import specifier */ var helpers_http;
+/* unused harmony import specifier */ var helpers_https;
 
 
 async function toBuffer(stream) {
@@ -66169,7 +66856,7 @@ async function json(stream) {
 }
 function req(url, opts = {}) {
     const href = typeof url === 'string' ? url : url.href;
-    const req = (href.startsWith('https:') ? https : http).request(url, opts);
+    const req = (href.startsWith('https:') ? helpers_https : helpers_http).request(url, opts);
     const promise = new Promise((resolve, reject) => {
         req
             .once('response', resolve)
@@ -66180,13 +66867,13 @@ function req(url, opts = {}) {
     return req;
 }
 //# sourceMappingURL=helpers.js.map
-;// CONCATENATED MODULE: ./node_modules/agent-base/dist/index.js
+;// ./node_modules/agent-base/dist/index.js
 
 
 
 
 const INTERNAL = Symbol('AgentBaseInternalState');
-class Agent extends external_http_.Agent {
+class Agent extends __WEBPACK_EXTERNAL_MODULE_http_Agent__ {
     constructor(opts) {
         super(opts);
         this[INTERNAL] = {};
@@ -66240,7 +66927,7 @@ class Agent extends external_http_.Agent {
             // @ts-expect-error `sockets` is readonly in `@types/node`
             this.sockets[name] = [];
         }
-        const fakeSocket = new external_net_.Socket({ writable: false });
+        const fakeSocket = new __WEBPACK_EXTERNAL_MODULE_net_Socket__({ writable: false });
         this.sockets[name].push(fakeSocket);
         // @ts-expect-error `totalSocketCount` isn't defined in `@types/node`
         this.totalSocketCount++;
@@ -66267,7 +66954,7 @@ class Agent extends external_http_.Agent {
     getName(options) {
         const secureEndpoint = this.isSecureEndpoint(options);
         if (secureEndpoint) {
-            return external_https_.Agent.prototype.getName.call(this, options);
+            return __WEBPACK_EXTERNAL_MODULE_https_Agent__.prototype.getName.call(this, options);
         }
         return super.getName(options);
     }
@@ -66327,9 +67014,9 @@ class Agent extends external_http_.Agent {
     }
 }
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: external "url"
-const external_url_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("url");
-;// CONCATENATED MODULE: ./node_modules/https-proxy-agent/dist/parse-proxy-response.js
+;// external "url"
+
+;// ./node_modules/https-proxy-agent/dist/parse-proxy-response.js
 
 const parse_proxy_response_debug = src('https-proxy-agent:parse-proxy-response');
 function parseProxyResponse(socket) {
@@ -66424,7 +67111,7 @@ function parseProxyResponse(socket) {
     });
 }
 //# sourceMappingURL=parse-proxy-response.js.map
-;// CONCATENATED MODULE: ./node_modules/proxy-agent-negotiate/dist/index.js
+;// ./node_modules/proxy-agent-negotiate/dist/index.js
 function createNegotiateAuth() {
     return async ({ response, scheme }) => {
         if (scheme.toLowerCase() !== 'negotiate') {
@@ -66460,7 +67147,7 @@ function createNegotiateAuth() {
     };
 }
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./node_modules/https-proxy-agent/dist/index.js
+;// ./node_modules/https-proxy-agent/dist/index.js
 
 
 
@@ -66473,7 +67160,7 @@ const dist_debug = src('https-proxy-agent');
 const setServernameFromNonIpHost = (options) => {
     if (options.servername === undefined &&
         options.host &&
-        !external_net_.isIP(options.host)) {
+        !__WEBPACK_EXTERNAL_MODULE_net_isIP__(options.host)) {
         return {
             ...options,
             servername: options.host,
@@ -66497,7 +67184,7 @@ class HttpsProxyAgent extends Agent {
     constructor(proxy, opts) {
         super(opts);
         this.options = { path: undefined };
-        this.proxy = typeof proxy === 'string' ? new external_url_namespaceObject.URL(proxy) : proxy;
+        this.proxy = typeof proxy === 'string' ? new __WEBPACK_EXTERNAL_MODULE_url_URL__(proxy) : proxy;
         this.proxyHeaders = opts?.headers ?? {};
         dist_debug('Creating new HttpsProxyAgent instance: %o', this.proxy.href);
         if (opts?.negotiate) {
@@ -66536,16 +67223,16 @@ class HttpsProxyAgent extends Agent {
         let socket;
         if (proxy.protocol === 'https:') {
             dist_debug('Creating `tls.Socket`: %o', this.connectOpts);
-            socket = external_tls_.connect(setServernameFromNonIpHost(this.connectOpts));
+            socket = __WEBPACK_EXTERNAL_MODULE_tls_connect__(setServernameFromNonIpHost(this.connectOpts));
         }
         else {
             dist_debug('Creating `net.Socket`: %o', this.connectOpts);
-            socket = external_net_.connect(this.connectOpts);
+            socket = __WEBPACK_EXTERNAL_MODULE_net_connect__(this.connectOpts);
         }
         const headers = typeof this.proxyHeaders === 'function'
             ? this.proxyHeaders()
             : { ...this.proxyHeaders };
-        const host = external_net_.isIPv6(opts.host) ? `[${opts.host}]` : opts.host;
+        const host = __WEBPACK_EXTERNAL_MODULE_net_isIPv6__(opts.host) ? `[${opts.host}]` : opts.host;
         let payload = `CONNECT ${host}:${opts.port} HTTP/1.1\r\n`;
         // Inject the `Proxy-Authorization` header if necessary.
         if (proxy.username || proxy.password) {
@@ -66573,7 +67260,7 @@ class HttpsProxyAgent extends Agent {
                 // The proxy is connecting to a TLS server, so upgrade
                 // this socket connection to a TLS connection.
                 dist_debug('Upgrading socket connection to TLS');
-                return external_tls_.connect({
+                return __WEBPACK_EXTERNAL_MODULE_tls_connect__({
                     ...dist_omit(setServernameFromNonIpHost(opts), 'host', 'path', 'port'),
                     socket,
                 });
@@ -66606,12 +67293,12 @@ class HttpsProxyAgent extends Agent {
         //
         // See: https://hackerone.com/reports/541502
         socket.destroy();
-        const fakeSocket = new external_net_.Socket({ writable: false });
+        const fakeSocket = new __WEBPACK_EXTERNAL_MODULE_net_Socket__({ writable: false });
         fakeSocket.readable = true;
         // Need to wait for the "socket" event to re-play the "data" events.
         req.once('socket', (s) => {
             dist_debug('Replaying proxy buffer for failed request');
-            external_assert_(s.listenerCount('data') > 0);
+            __WEBPACK_EXTERNAL_MODULE_assert_default__(s.listenerCount('data') > 0);
             // Replay the "buffered" Buffer onto the fake `socket`, since at
             // this point the HTTP module machinery has been hooked up for
             // the user.
@@ -66627,15 +67314,15 @@ class HttpsProxyAgent extends Agent {
         const { proxy } = this;
         let socket;
         if (proxy.protocol === 'https:') {
-            socket = external_tls_.connect(setServernameFromNonIpHost(this.connectOpts));
+            socket = __WEBPACK_EXTERNAL_MODULE_tls_connect__(setServernameFromNonIpHost(this.connectOpts));
         }
         else {
-            socket = external_net_.connect(this.connectOpts);
+            socket = __WEBPACK_EXTERNAL_MODULE_net_connect__(this.connectOpts);
         }
         const headers = typeof this.proxyHeaders === 'function'
             ? this.proxyHeaders()
             : { ...this.proxyHeaders };
-        const host = external_net_.isIPv6(opts.host) ? `[${opts.host}]` : opts.host;
+        const host = __WEBPACK_EXTERNAL_MODULE_net_isIPv6__(opts.host) ? `[${opts.host}]` : opts.host;
         let payload = `CONNECT ${host}:${opts.port} HTTP/1.1\r\n`;
         if (proxy.username || proxy.password) {
             const auth = `${decodeURIComponent(proxy.username)}:${decodeURIComponent(proxy.password)}`;
@@ -66661,7 +67348,7 @@ class HttpsProxyAgent extends Agent {
             req.once('socket', resume);
             if (opts.secureEndpoint) {
                 dist_debug('Upgrading socket connection to TLS');
-                return external_tls_.connect({
+                return __WEBPACK_EXTERNAL_MODULE_tls_connect__({
                     ...dist_omit(setServernameFromNonIpHost(opts), 'host', 'path', 'port'),
                     socket,
                 });
@@ -66695,7 +67382,7 @@ function dist_omit(obj, ...keys) {
     return ret;
 }
 //# sourceMappingURL=index.js.map
-;// CONCATENATED MODULE: ./lib/repositories/GithubRepository.js
+;// ./lib/repositories/GithubRepository.js
 
 
 
@@ -66703,64 +67390,41 @@ function dist_omit(obj, ...keys) {
 
 class GithubRepository extends BaseRepository {
     async getDiffRemote(owner, repo, base, head, includeOnlyPaths) {
-        let changedFilesCount = 0;
-        let additionCount = 0;
-        let deletionCount = 0;
-        let changeCount = 0;
         const pathFilteringEnabled = (includeOnlyPaths && includeOnlyPaths.length > 0) == true;
+        const patterns = includeOnlyPaths || [];
+        const matchesPatterns = (filename) => patterns.some(p => filename.startsWith(p));
         if (pathFilteringEnabled) {
             core_info(`ℹ️ Path filtering enabled with patterns: ${includeOnlyPaths?.join(', ')}`);
         }
-        // Fetch comparisons recursively until we don't find any commits
-        // This is because the GitHub API limits the number of commits returned in a single response.
+        // Fetch the commits of the comparison page by page, as the GitHub API limits the number of commits returned in a single response.
+        // The pages are in chronological order, the changed files of the complete range are only included in the first page.
         let allCommits = [];
-        let compareHead = head;
-        while (true) {
+        let changedFiles = undefined;
+        for (let page = 1;; page++) {
             const compareResult = await this.octokit.repos.compareCommits({
                 owner,
                 repo,
                 base,
-                head: compareHead
+                head,
+                per_page: 100,
+                page
             });
-            if (compareResult.data.total_commits === 0) {
+            changedFiles ??= compareResult.data.files || [];
+            allCommits = allCommits.concat(compareResult.data.commits);
+            if (compareResult.data.commits.length === 0 || allCommits.length >= compareResult.data.total_commits) {
                 break;
             }
-            // When no path filtering is enabled, we can use the aggregate file stats from compare API
-            if (!pathFilteringEnabled) {
-                const files = compareResult.data.files || [];
-                changedFilesCount += files.length;
-                for (const file of files) {
-                    additionCount += file.additions;
-                    deletionCount += file.deletions;
-                    changeCount += file.changes;
-                }
-                allCommits = compareResult.data.commits.concat(allCommits);
-            }
-            else {
-                // With path filtering, we will collect all commits here first; counting is done per commit after fetching their files
-                allCommits = compareResult.data.commits.concat(allCommits);
-            }
-            compareHead = `${compareResult.data.commits[0].sha}^`;
         }
         core_info(`ℹ️ Found ${allCommits.length} commits from the GitHub API for ${owner}/${repo}`);
         let filteredCommits = allCommits;
         if (pathFilteringEnabled) {
             // Make an extra API call per commit to determine modified files and filter by includeOnlyPaths
-            const patterns = includeOnlyPaths || [];
             const commitsAfterFilter = [];
             for (const commit of allCommits) {
                 try {
                     const commitResp = await this.octokit.repos.getCommit({ owner, repo, ref: commit.sha });
                     const files = commitResp.data.files || [];
-                    const matchingFiles = files.filter(f => patterns.some(p => f.filename.startsWith(p)));
-                    if (matchingFiles.length > 0) {
-                        // count only matching files
-                        changedFilesCount += matchingFiles.length;
-                        for (const file of matchingFiles) {
-                            additionCount += file.additions || 0;
-                            deletionCount += file.deletions || 0;
-                            changeCount += file.changes || 0;
-                        }
+                    if (files.some(f => matchesPatterns(f.filename))) {
                         commitsAfterFilter.push(commit);
                     }
                 }
@@ -66769,9 +67433,21 @@ class GithubRepository extends BaseRepository {
                 }
             }
             filteredCommits = commitsAfterFilter;
+            // only count the changes of matching files
+            changedFiles = changedFiles?.filter(f => matchesPatterns(f.filename));
+        }
+        // The aggregated changes of the complete range (like `git diff base...head`), not the sum of the changes per commit, which would
+        // count a file modified by multiple commits (e.g. a commit of a PR and the merge commit of the PR) multiple times.
+        let additionCount = 0;
+        let deletionCount = 0;
+        let changeCount = 0;
+        for (const file of changedFiles || []) {
+            additionCount += file.additions;
+            deletionCount += file.deletions;
+            changeCount += file.changes;
         }
         return {
-            changedFiles: changedFilesCount,
+            changedFiles: changedFiles?.length || 0,
             additions: additionCount,
             deletions: deletionCount,
             changes: changeCount,
@@ -66780,6 +67456,7 @@ class GithubRepository extends BaseRepository {
                 .filter(commit => commit.sha)
                 .map(commit => ({
                 sha: commit.sha || '',
+                htmlURL: commit.html_url || '',
                 summary: commit.commit.message.split('\n')[0],
                 message: commit.commit.message,
                 author: commit.author?.login || commit.commit.author?.name || '',
@@ -66882,15 +67559,49 @@ class GithubRepository extends BaseRepository {
         }
         pr.reviews = prReviews;
     }
+    async getNewContributors(owner, repo, firstMerges) {
+        const newContributors = new Set();
+        const authors = Array.from(firstMerges.keys());
+        // batch multiple searches into a single GraphQL request, the search only needs the count of matching PRs
+        const batchSize = 20;
+        for (let i = 0; i < authors.length; i += batchSize) {
+            const batch = authors.slice(i, i + batchSize);
+            const variables = {};
+            const searches = batch.map((author, index) => {
+                const mergedBefore = firstMerges.get(author)?.toISOString();
+                variables[`q${index}`] = `repo:${owner}/${repo} is:pr is:merged author:${author} merged:<${mergedBefore}`;
+                return `a${index}: search(type: ISSUE, query: $q${index}, first: 0) { issueCount }`;
+            });
+            const declarations = batch.map((_, index) => `$q${index}: String!`).join(', ');
+            const result = await this.octokit.graphql(`query(${declarations}) { ${searches.join(' ')} }`, variables);
+            batch.forEach((author, index) => {
+                if (result[`a${index}`]?.issueCount === 0) {
+                    newContributors.add(author);
+                }
+            });
+        }
+        core_info(`ℹ️ Identified ${newContributors.size} new contributor(s) out of ${authors.length} author(s) for ${owner}/${repo}`);
+        return newContributors;
+    }
     get defaultUrl() {
         return 'https://api.github.com';
     }
     get homeUrl() {
-        return this.url?.replace('api.', '') || 'https://github.com';
+        if (this.homeUrlOverride) {
+            return this.homeUrlOverride;
+        }
+        const url = (this.url || this.defaultUrl).replace(/\/+$/, '');
+        // GitHub Enterprise Server serves its REST API below `/api/v3` of the web url
+        const enterpriseServerUrl = url.replace(/\/api(?:\/v3)?$/i, '');
+        if (enterpriseServerUrl !== url) {
+            return enterpriseServerUrl;
+        }
+        // github.com and GitHub Enterprise Cloud with data residency (`*.ghe.com`) serve their API from an `api.` subdomain
+        return url.replace(/^(https?:\/\/)api\./i, '$1');
     }
     octokit;
-    constructor(token, url, repositoryPath) {
-        super(token, url, repositoryPath);
+    constructor(token, url, repositoryPath, homeUrl) {
+        super(token, url, repositoryPath, homeUrl);
         this.url = url || this.defaultUrl;
         // load octokit instance
         this.octokit = new dist_src_Octokit({
@@ -67029,7 +67740,7 @@ class GithubRepository extends BaseRepository {
     }
 }
 
-;// CONCATENATED MODULE: ./node_modules/gitea-js/dist/index.mjs
+;// ./node_modules/gitea-js/dist/index.mjs
 var __defProp = Object.defineProperty;
 var __defProps = Object.defineProperties;
 var __getOwnPropDescs = Object.getOwnPropertyDescriptors;
@@ -67063,13 +67774,13 @@ var __objRest = (source, exclude) => {
 };
 
 // src/api.ts
-var ContentType = /* @__PURE__ */ ((ContentType2) => {
+var ContentType = /* @__PURE__ */ (/* unused pure expression or super */ null && (((ContentType2) => {
   ContentType2["Json"] = "application/json";
   ContentType2["FormData"] = "multipart/form-data";
   ContentType2["UrlEncoded"] = "application/x-www-form-urlencoded";
   ContentType2["Text"] = "text/plain";
   return ContentType2;
-})(ContentType || {});
+})(ContentType || {})));
 var dist_HttpClient = class {
   constructor(apiConfig = {}) {
     this.baseUrl = "/api/v1";
@@ -73453,7 +74164,7 @@ function giteaApi(baseUrl, options) {
  * This documentation describes the Gitea API.
  */
 
-;// CONCATENATED MODULE: ./lib/repositories/GiteaRepository.js
+;// ./lib/repositories/GiteaRepository.js
 
 
 
@@ -73465,11 +74176,13 @@ class GiteaRepository extends BaseRepository {
         return 'https://gitea.com';
     }
     get homeUrl() {
-        return 'https://gitea.com';
+        // set (and trailing-slash trimmed) in the constructor
+        return this.homeUrlOverride || this.url;
     }
-    constructor(token, url, repositoryPath) {
-        super(token, url, repositoryPath);
-        this.url = url || this.defaultUrl;
+    constructor(token, url, repositoryPath, homeUrl) {
+        super(token, url, repositoryPath, homeUrl);
+        // the `baseUrl` of a gitea instance is its web root (gitea-js appends `/api/v1` itself)
+        this.url = (url || this.defaultUrl).replace(/\/+$/, '');
         this.api = giteaApi(this.url, {
             token
         });
@@ -73500,8 +74213,8 @@ class GiteaRepository extends BaseRepository {
             number: pr.number || 0,
             title: pr.title || '',
             htmlURL: pr.html_url || '',
-            baseBranch: pr.base?.repo?.default_branch || '',
-            branch: pr.merge_base || '',
+            baseBranch: pr.base?.ref || '',
+            branch: pr.head?.ref || '',
             mergedAt: pr.merged_at ? moment(pr.merged_at) : undefined,
             mergeCommitSha: pr.merge_commit_sha || '',
             author: pr.user?.login || '',
@@ -73540,6 +74253,7 @@ class GiteaRepository extends BaseRepository {
             commits: commitInfo.count,
             commitInfo: commitInfo.commits.map(commit => ({
                 sha: commit.sha,
+                htmlURL: `${this.homeUrl}/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/commit/${commit.sha}`,
                 summary: commit.subject.split('\n')[0],
                 message: commit.message,
                 author: commit.author,
@@ -73613,6 +74327,11 @@ class GiteaRepository extends BaseRepository {
         }
         pr.reviews = prReviews;
     }
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+    async getNewContributors(owner, repo, firstMerges) {
+        core_info(`⚠️ getNewContributors not supported for gitea`);
+        return new Set();
+    }
     mapComment = (comment) => ({
         id: comment.id || 0,
         htmlURL: comment.html_url || '',
@@ -73643,7 +74362,7 @@ class GiteaRepository extends BaseRepository {
     }
 }
 
-;// CONCATENATED MODULE: ./lib/repositories/OfflineRepository.js
+;// ./lib/repositories/OfflineRepository.js
 
 
 
@@ -73699,6 +74418,7 @@ class OfflineRepository extends BaseRepository {
             commits: commitInfo.count,
             commitInfo: commitInfo.commits.map(commit => ({
                 sha: commit.sha,
+                htmlURL: '', // no platform available offline
                 summary: commit.subject.split('\n')[0],
                 message: commit.message,
                 author: commit.author,
@@ -73739,9 +74459,14 @@ class OfflineRepository extends BaseRepository {
     async getReviews(owner, repo, pr) {
         core_info(`⚠️ getReviews not supported in offline mode`);
     }
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+    async getNewContributors(owner, repo, firstMerges) {
+        core_info(`⚠️ getNewContributors not supported in offline mode`);
+        return new Set();
+    }
 }
 
-;// CONCATENATED MODULE: ./lib/main.js
+;// ./lib/main.js
 
 
 
@@ -73801,6 +74526,7 @@ async function run() {
         const configuration = mergeConfiguration(configJson, configFile, mode);
         // read in repository inputs
         const baseUrl = getInput('baseUrl');
+        const homeUrl = getInput('homeUrl');
         const token = getInput('token') || process.env.GITHUB_TOKEN || '';
         if (token)
             core_setSecret(token);
@@ -73817,6 +74543,7 @@ async function run() {
         const fetchReviewers = getInput('fetchReviewers') === 'true';
         const fetchReleaseInformation = getInput('fetchReleaseInformation') === 'true';
         const fetchReviews = getInput('fetchReviews') === 'true';
+        const fetchNewContributors = getInput('fetchNewContributors') === 'true';
         const exportCache = getInput('exportCache') === 'true';
         const exportOnly = getInput('exportOnly') === 'true';
         const cache = getInput('cache');
@@ -73827,8 +74554,8 @@ async function run() {
         // Use OfflineRepository if offline mode is enabled, otherwise use the selected platform
         const repositoryUtils = offlineMode
             ? new OfflineRepository(repositoryPath)
-            : new supportedPlatform[platform](token, baseUrl, repositoryPath);
-        const result = await new ReleaseNotesBuilder(baseUrl, repositoryUtils, repositoryPath, owner, repo, fromTag, toTag, includeOpen, failOnError, ignorePreReleases, fetchViaCommits, fetchReviewers, fetchReleaseInformation, fetchReviews, mode, exportCache, exportOnly, cache, configuration, includeOnlyPaths).build();
+            : new supportedPlatform[platform](token, baseUrl, repositoryPath, homeUrl);
+        const result = await new ReleaseNotesBuilder(baseUrl, repositoryUtils, repositoryPath, owner, repo, fromTag, toTag, includeOpen, failOnError, ignorePreReleases, fetchViaCommits, fetchReviewers, fetchReleaseInformation, fetchReviews, mode, exportCache, exportOnly, cache, configuration, includeOnlyPaths, fetchNewContributors).build();
         setOutput('changelog', result);
         // write the result in changelog to file if possible
         const outputFile = getInput('outputFile');
